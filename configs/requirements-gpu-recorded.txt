@@ -1,0 +1,10 @@
+# Historical T4 environment, not a cross-platform installation promise.
+transformers==4.57.6
+peft==0.18.1
+accelerate==1.12.0
+huggingface-hub==0.36.2
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.8.0
+tokenizers==0.22.2
+# Original Python 3.13.18; torch 2.14.1+cu130 is provided by the recorded Colab image.

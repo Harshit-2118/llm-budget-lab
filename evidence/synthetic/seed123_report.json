@@ -1,0 +1,1492 @@
+{
+  "config": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "seed": 123,
+    "epochs": 2,
+    "batch_size": 2,
+    "accumulation": 8,
+    "learning_rate": 0.0002,
+    "max_length": 320,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "peft": "0.18.1",
+    "accelerate": "1.12.0",
+    "data_sha256": {
+      "train": "54fe1197b1749f3d73c0d988625c4b70512052d54718e24fc0b6c6c0496154ff",
+      "validation": "2a258f96eda5a2012574a6f327498843359339da8e1a7f536fbed4655a33edbb",
+      "test": "0466c56a79ceed9a80160970778bcd951cc61ec26ab3758d3ec5d3d6b15b8658"
+    }
+  },
+  "baseline_validation": {
+    "metrics": {
+      "valid_json": 0.78125,
+      "schema_ok": 0.03125,
+      "exact": 0.0
+    },
+    "predictions": [
+      {
+        "ticket": "Here is what happened: the program stops responding. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the bill includes an extra charge. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: password recovery is failing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: I cannot access my profile. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the program stops responding. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"urgent\",\n  \"priority\": 1\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: password recovery is failing. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: my delivery date keeps changing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the bill includes an extra charge. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the courier has not brought my order. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"normal\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? I cannot access my profile. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the courier has not brought my order. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? password recovery is failing. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"urgent\",\n  \"priority\": \"normal\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the application shows a blank screen. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: I cannot access my profile. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the program stops responding. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? my delivery date keeps changing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the application shows a blank screen. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"high\"\n}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the subscription fee is incorrect. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? I cannot access my profile. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the courier has not brought my order. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the subscription fee is incorrect. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the courier has not brought my order. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? my delivery date keeps changing. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the subscription fee is incorrect. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the application shows a blank screen. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the bill includes an extra charge. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the program stops responding. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the application shows a blank screen. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? password recovery is failing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: my delivery date keeps changing. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Could someone investigate? the subscription fee is incorrect. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: the bill includes an extra charge. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      }
+    ]
+  },
+  "baseline_test": {
+    "metrics": {
+      "valid_json": 0.84375,
+      "schema_ok": 0.0,
+      "exact": 0.0
+    },
+    "predictions": [
+      {
+        "ticket": "I need assistance because opening settings makes the app shut down. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — a duplicate debit appears on my statement. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the sign-in page rejects my credentials. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because my access was disabled after failed logins. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — opening settings makes the app shut down. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the sign-in page rejects my credentials. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the shipment has been stuck in transit. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because a duplicate debit appears on my statement. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because my parcel was left at another building. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — my access was disabled after failed logins. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — my parcel was left at another building. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the sign-in page rejects my credentials. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the program hangs whenever I save a file. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because my access was disabled after failed logins. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — opening settings makes the app shut down. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the shipment has been stuck in transit. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the program hangs whenever I save a file. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"A3\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — you billed my card after cancellation. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — my access was disabled after failed logins. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because my parcel was left at another building. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"D2\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because you billed my card after cancellation. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — my parcel was left at another building. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the shipment has been stuck in transit. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because you billed my card after cancellation. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the program hangs whenever I save a file. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "```json\n{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}\n```",
+        "valid_json": false,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — a duplicate debit appears on my statement. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because opening settings makes the app shut down. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the program hangs whenever I save a file. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the sign-in page rejects my credentials. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the shipment has been stuck in transit. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — you billed my card after cancellation. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because a duplicate debit appears on my statement. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\n  \"route\": \"B7\",\n  \"priority\": \"urgent\"\n}",
+        "valid_json": true,
+        "schema_ok": false,
+        "exact": false
+      }
+    ]
+  },
+  "tuned_validation": {
+    "metrics": {
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "exact": 0.96875
+    },
+    "predictions": [
+      {
+        "ticket": "Here is what happened: the program stops responding. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the bill includes an extra charge. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: password recovery is failing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "Here is what happened: I cannot access my profile. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the program stops responding. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: password recovery is failing. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: my delivery date keeps changing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the bill includes an extra charge. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the courier has not brought my order. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? I cannot access my profile. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the courier has not brought my order. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? password recovery is failing. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the application shows a blank screen. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: I cannot access my profile. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the program stops responding. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? my delivery date keeps changing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the application shows a blank screen. Please investigate this URGENT issue.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the subscription fee is incorrect. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? I cannot access my profile. There is no rush.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the courier has not brought my order. Please investigate this URGENT issue.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the subscription fee is incorrect. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the courier has not brought my order. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? my delivery date keeps changing. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the subscription fee is incorrect. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the application shows a blank screen. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the bill includes an extra charge. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the program stops responding. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the application shows a blank screen. There is no rush.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? password recovery is failing. Please investigate this URGENT issue.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: my delivery date keeps changing. There is no rush.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Could someone investigate? the subscription fee is incorrect. Please investigate this URGENT issue.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Here is what happened: the bill includes an extra charge. There is no rush.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      }
+    ]
+  },
+  "tuned_test": {
+    "metrics": {
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "exact": 0.8125
+    },
+    "predictions": [
+      {
+        "ticket": "I need assistance because opening settings makes the app shut down. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — a duplicate debit appears on my statement. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because the sign-in page rejects my credentials. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because my access was disabled after failed logins. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — opening settings makes the app shut down. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because the sign-in page rejects my credentials. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because the shipment has been stuck in transit. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because a duplicate debit appears on my statement. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because my parcel was left at another building. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — my access was disabled after failed logins. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — my parcel was left at another building. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — the sign-in page rejects my credentials. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — the program hangs whenever I save a file. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because my access was disabled after failed logins. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — opening settings makes the app shut down. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — the shipment has been stuck in transit. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the program hangs whenever I save a file. Please address this immediately.",
+        "target": {
+          "route": "T9",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "Support request — you billed my card after cancellation. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — my access was disabled after failed logins. Whenever you have time is fine.",
+        "target": {
+          "route": "A3",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because my parcel was left at another building. Please address this immediately.",
+        "target": {
+          "route": "D2",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because you billed my card after cancellation. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — my parcel was left at another building. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — the shipment has been stuck in transit. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because you billed my card after cancellation. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — the program hangs whenever I save a file. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — a duplicate debit appears on my statement. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because opening settings makes the app shut down. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": false
+      },
+      {
+        "ticket": "I need assistance because the program hangs whenever I save a file. Whenever you have time is fine.",
+        "target": {
+          "route": "T9",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"T9\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — the sign-in page rejects my credentials. Please address this immediately.",
+        "target": {
+          "route": "A3",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"A3\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because the shipment has been stuck in transit. Whenever you have time is fine.",
+        "target": {
+          "route": "D2",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"D2\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "Support request — you billed my card after cancellation. Please address this immediately.",
+        "target": {
+          "route": "B7",
+          "priority": "high"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"high\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      },
+      {
+        "ticket": "I need assistance because a duplicate debit appears on my statement. Whenever you have time is fine.",
+        "target": {
+          "route": "B7",
+          "priority": "normal"
+        },
+        "output": "{\"route\": \"B7\", \"priority\": \"normal\"}",
+        "valid_json": true,
+        "schema_ok": true,
+        "exact": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "assistant_token_loss": 0.15510313092090655,
+      "validation": {
+        "valid_json": 1.0,
+        "schema_ok": 1.0,
+        "exact": 0.8125
+      }
+    },
+    {
+      "epoch": 2,
+      "assistant_token_loss": 0.016857929491038703,
+      "validation": {
+        "valid_json": 1.0,
+        "schema_ok": 1.0,
+        "exact": 0.96875
+      }
+    }
+  ],
+  "selected_epoch": 2,
+  "training_seconds": 43.86900118699998,
+  "peak_gpu_allocated_gib": 1.6477413177490234,
+  "optimizer_updates": 32,
+  "skipped_updates": 0
+}

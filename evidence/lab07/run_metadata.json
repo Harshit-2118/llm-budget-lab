@@ -1,0 +1,1712 @@
+[
+  {
+    "run": "b1_lexical_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_lexical_s17",
+      "subset_sha256": "09e48ca24b1308bc2afcf43d2a2c6478995e35d4d0ae667416916b558a488d3b",
+      "optimizer_seed": 17
+    },
+    "block": 1,
+    "method": "lexical",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564378,
+      "target_tokens": 11104,
+      "padded_positions": 573856,
+      "weighted_loss": 3728.6644936539233,
+      "training_seconds": 119.91161698900032,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6990051893814395
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5428801123738154
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4603531305250866
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4186038208683498
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3872569048334336
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.36396792913975484
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.34476723948743365
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.33579471304520203
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5325022261798753,
+      "macro_accuracy": 0.5298619926439475,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.9789919079999
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.6493506493506493,
+      "macro_accuracy": 0.6493506493506493,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.987012987012987,
+      "evaluation_session_seconds": 4.790955606999887
+    },
+    "subset_tokens": 564378,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b1_lexical_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_lexical_s42",
+      "subset_sha256": "09e48ca24b1308bc2afcf43d2a2c6478995e35d4d0ae667416916b558a488d3b",
+      "optimizer_seed": 42
+    },
+    "block": 1,
+    "method": "lexical",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564378,
+      "target_tokens": 11104,
+      "padded_positions": 573472,
+      "weighted_loss": 3638.507645368576,
+      "training_seconds": 119.91086215900032,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6779064662893847
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5102603560111515
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4646251072502964
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.41632163070480044
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3807946460346755
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.36228084349470224
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3411382816665208
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3276754003393891
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5138023152270703,
+      "macro_accuracy": 0.514528203625948,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.52920962700045
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5324675324675324,
+      "macro_accuracy": 0.5324675324675324,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 5.134587603999535
+    },
+    "subset_tokens": 564378,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b1_random_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_random_s17",
+      "subset_sha256": "e52badd289bd90ec0e748e3ff9cb17652f6c575113239cbe92d7cc165c477153",
+      "optimizer_seed": 17
+    },
+    "block": 1,
+    "method": "random",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564362,
+      "target_tokens": 11104,
+      "padded_positions": 573440,
+      "weighted_loss": 3825.992477186024,
+      "training_seconds": 119.96792481099965,
+      "peak_gpu_gib": 3.942751884460449,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7698511417973641
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5799784541662805
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4922729134482093
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4430362285285831
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.4015855999891478
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3744656024698836
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3552258710390282
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.34455984124513905
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5178094390026714,
+      "macro_accuracy": 0.5177066041727696,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.6360691750001
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5844155844155844,
+      "macro_accuracy": 0.5844155844155844,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 4.84618067800011
+    },
+    "subset_tokens": 564362,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b1_random_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_random_s42",
+      "subset_sha256": "e52badd289bd90ec0e748e3ff9cb17652f6c575113239cbe92d7cc165c477153",
+      "optimizer_seed": 42
+    },
+    "block": 1,
+    "method": "random",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564362,
+      "target_tokens": 11104,
+      "padded_positions": 573632,
+      "weighted_loss": 3793.22853047587,
+      "training_seconds": 120.12371268499942,
+      "peak_gpu_gib": 3.9405927658081055,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6817589845828237
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5295885529470149
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.46669997028757376
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.42135092820663655
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3961078225498159
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3755253298813819
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3538851538995531
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.341609197629311
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5084594835262689,
+      "macro_accuracy": 0.5099827490804935,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 134.91097193500013
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5324675324675324,
+      "macro_accuracy": 0.5324675324675324,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 5.466885625000032
+    },
+    "subset_tokens": 564362,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b1_semantic_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_semantic_s17",
+      "subset_sha256": "75dbaf2291a99bdc5685bc4ce32ff7bff0a5ec449523ef09675169956158e05f",
+      "optimizer_seed": 17
+    },
+    "block": 1,
+    "method": "semantic",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564594,
+      "target_tokens": 11104,
+      "padded_positions": 573760,
+      "weighted_loss": 3688.5428446847945,
+      "training_seconds": 120.0718505359996,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6670143192806918
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5190473255513547
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.45916936287671933
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4244318217055595
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3878109320414282
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.35984998754392555
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3408851067678895
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.33218145215100814
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5258236865538736,
+      "macro_accuracy": 0.5246330110991766,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.70467520300008
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.6233766233766234,
+      "macro_accuracy": 0.6233766233766234,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 5.173798164000118
+    },
+    "subset_tokens": 564594,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b1_semantic_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b1_semantic_s42",
+      "subset_sha256": "75dbaf2291a99bdc5685bc4ce32ff7bff0a5ec449523ef09675169956158e05f",
+      "optimizer_seed": 42
+    },
+    "block": 1,
+    "method": "semantic",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564594,
+      "target_tokens": 11104,
+      "padded_positions": 573968,
+      "weighted_loss": 3731.2178265359253,
+      "training_seconds": 119.6363992380002,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.716817042129914
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5474990384474459
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.47961175546831974
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.42709711517947024
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3897781316999222
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3656062217560917
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.347768987621834
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.33602466017074256
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5146927871772039,
+      "macro_accuracy": 0.5157585522247177,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.05211205599971
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5714285714285714,
+      "macro_accuracy": 0.5714285714285714,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.961038961038961,
+      "evaluation_session_seconds": 5.563540133999595
+    },
+    "subset_tokens": 564594,
+    "token_mismatch": 0.0004110836661575372
+  },
+  {
+    "run": "b2_lexical_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_lexical_s17",
+      "subset_sha256": "3a0a0282c4e5b0602e2915a0b3559db488baef20267b25b895132997490b7f7b",
+      "optimizer_seed": 17
+    },
+    "block": 2,
+    "method": "lexical",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564807,
+      "target_tokens": 11104,
+      "padded_positions": 574288,
+      "weighted_loss": 3788.4721636185423,
+      "training_seconds": 119.90716740400148,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7261507631425398
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5655316984224696
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.48754527981097534
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4413957851022451
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.4044363262169382
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3757309589995814
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3512471570762843
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3411808504699696
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5333926981300089,
+      "macro_accuracy": 0.5319923184584838,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.50125523499992
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5844155844155844,
+      "macro_accuracy": 0.5844155844155844,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 4.814061551999657
+    },
+    "subset_tokens": 564807,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b2_lexical_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_lexical_s42",
+      "subset_sha256": "3a0a0282c4e5b0602e2915a0b3559db488baef20267b25b895132997490b7f7b",
+      "optimizer_seed": 42
+    },
+    "block": 2,
+    "method": "lexical",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564807,
+      "target_tokens": 11104,
+      "padded_positions": 574528,
+      "weighted_loss": 3712.3828014349565,
+      "training_seconds": 119.7913347610006,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6961411622164569
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5209472601772163
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4596938595936024
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4150903263425661
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3826049264396698
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.361953259030866
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3441685798566844
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3343284223194305
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5280498664292075,
+      "macro_accuracy": 0.5290303681281124,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.7544275539999
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5454545454545454,
+      "macro_accuracy": 0.5454545454545454,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 4.763848263999989
+    },
+    "subset_tokens": 564807,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b2_random_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_random_s17",
+      "subset_sha256": "37f0bb973356cfb07f43ccf57519e25e349c5cfcc22d425555ef9999916399bb",
+      "optimizer_seed": 17
+    },
+    "block": 2,
+    "method": "random",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564875,
+      "target_tokens": 11104,
+      "padded_positions": 574320,
+      "weighted_loss": 3993.014008591883,
+      "training_seconds": 119.5623842369996,
+      "peak_gpu_gib": 3.8675551414489746,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7341239195050372
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5856796999160344
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.5029894799462741
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4559575739439159
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.41823989387321625
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.39026097394159937
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3721754760750998
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3596014056729001
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5142475512021372,
+      "macro_accuracy": 0.5144598509260165,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.6773645610001
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5844155844155844,
+      "macro_accuracy": 0.5844155844155844,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 5.044907430000421
+    },
+    "subset_tokens": 564875,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b2_random_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_random_s42",
+      "subset_sha256": "37f0bb973356cfb07f43ccf57519e25e349c5cfcc22d425555ef9999916399bb",
+      "optimizer_seed": 42
+    },
+    "block": 2,
+    "method": "random",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564875,
+      "target_tokens": 11104,
+      "padded_positions": 574176,
+      "weighted_loss": 3967.622320752591,
+      "training_seconds": 119.75698312999987,
+      "peak_gpu_gib": 3.8685317039489746,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7109838330194643
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5513814601060184
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4897648724207288
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.44666630101585864
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.40700394137955714
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.39073395277684153
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.36989586466061536
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3573146902695057
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5102404274265361,
+      "macro_accuracy": 0.5112814503791946,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.56104435399993
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5584415584415584,
+      "macro_accuracy": 0.5584415584415584,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 5.310618751999982
+    },
+    "subset_tokens": 564875,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b2_semantic_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_semantic_s17",
+      "subset_sha256": "ea57c59c6093122e0212ab99a9b4f397aaf9dde7175d7cc4cd8caad86b8579a8",
+      "optimizer_seed": 17
+    },
+    "block": 2,
+    "method": "semantic",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564902,
+      "target_tokens": 11104,
+      "padded_positions": 574336,
+      "weighted_loss": 3802.5275073628873,
+      "training_seconds": 119.94862813100008,
+      "peak_gpu_gib": 4.005168437957764,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7034464959797075
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5387057685414481
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.47891820165794774
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4389821783895192
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.4028775655865488
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3753981433035752
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3498701565253342
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.34244664151322834
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5325022261798753,
+      "macro_accuracy": 0.532208768674934,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.7233639320002
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5974025974025974,
+      "macro_accuracy": 0.5974025974025974,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.961038961038961,
+      "evaluation_session_seconds": 5.318146726999657
+    },
+    "subset_tokens": 564902,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b2_semantic_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b2_semantic_s42",
+      "subset_sha256": "ea57c59c6093122e0212ab99a9b4f397aaf9dde7175d7cc4cd8caad86b8579a8",
+      "optimizer_seed": 42
+    },
+    "block": 2,
+    "method": "semantic",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564902,
+      "target_tokens": 11104,
+      "padded_positions": 574208,
+      "weighted_loss": 3794.066993116634,
+      "training_seconds": 119.79135509700018,
+      "peak_gpu_gib": 4.005845069885254,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6943569865175768
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5260654257546323
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.460171357043942
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4196421546777085
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.38849990488594244
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.36605051462202404
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.35269282411795516
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3416847075933568
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5071237756010686,
+      "macro_accuracy": 0.5086156950818606,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.24533814999995
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5714285714285714,
+      "macro_accuracy": 0.5714285714285714,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 4.869829865999691
+    },
+    "subset_tokens": 564902,
+    "token_mismatch": 0.00016819904852454024
+  },
+  {
+    "run": "b3_lexical_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_lexical_s17",
+      "subset_sha256": "a24b91f4910cb0aa347282054160ff198b23e2b4901238effa900690475d062c",
+      "optimizer_seed": 17
+    },
+    "block": 3,
+    "method": "lexical",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564539,
+      "target_tokens": 11104,
+      "padded_positions": 573616,
+      "weighted_loss": 3746.8723908048123,
+      "training_seconds": 119.87040687700028,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6692580576196662
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5341325752192727
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4693416458477889
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.42936553787640486
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.39478150870945405
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.371241010170796
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.34924855752212614
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3374344732353037
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5351736420302761,
+      "macro_accuracy": 0.5341909969729518,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 136.1419455689993
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.6233766233766234,
+      "macro_accuracy": 0.6233766233766234,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 4.851702403000672
+    },
+    "subset_tokens": 564539,
+    "token_mismatch": 0.0007442955065816989
+  },
+  {
+    "run": "b3_lexical_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_lexical_s42",
+      "subset_sha256": "a24b91f4910cb0aa347282054160ff198b23e2b4901238effa900690475d062c",
+      "optimizer_seed": 42
+    },
+    "block": 3,
+    "method": "lexical",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564539,
+      "target_tokens": 11104,
+      "padded_positions": 573664,
+      "weighted_loss": 3706.4156144335866,
+      "training_seconds": 119.66193103100022,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7223985411918147
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5424914870084742
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4831816073639406
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.429251629945602
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3921430331374293
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.371190308440216
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3475506941562713
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3337910315592207
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5258236865538736,
+      "macro_accuracy": 0.5280164697457931,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.25776041900008
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5844155844155844,
+      "macro_accuracy": 0.5844155844155844,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.987012987012987,
+      "evaluation_session_seconds": 5.368110531999719
+    },
+    "subset_tokens": 564539,
+    "token_mismatch": 0.0007442955065816989
+  },
+  {
+    "run": "b3_random_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_random_s17",
+      "subset_sha256": "f229fb0ec8212441d135dd25d33519f2c8f5c7f607ee6f7a83956cf53df6d6da",
+      "optimizer_seed": 17
+    },
+    "block": 3,
+    "method": "random",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564292,
+      "target_tokens": 11104,
+      "padded_positions": 573344,
+      "weighted_loss": 3917.012413471006,
+      "training_seconds": 119.90096310800004,
+      "peak_gpu_gib": 3.8675551414489746,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7108874713314247
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.555133932874936
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4737773615660992
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.43906485793788175
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.4077982798918184
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.38151641569191835
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3647925208759103
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.35275688161662516
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5369545859305432,
+      "macro_accuracy": 0.5354555219216873,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.37242035600002
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.6363636363636364,
+      "macro_accuracy": 0.6363636363636364,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.974025974025974,
+      "evaluation_session_seconds": 4.9507511480001085
+    },
+    "subset_tokens": 564292,
+    "token_mismatch": 0.0007442955065816989
+  },
+  {
+    "run": "b3_random_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_random_s42",
+      "subset_sha256": "f229fb0ec8212441d135dd25d33519f2c8f5c7f607ee6f7a83956cf53df6d6da",
+      "optimizer_seed": 42
+    },
+    "block": 3,
+    "method": "random",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564292,
+      "target_tokens": 11104,
+      "padded_positions": 573184,
+      "weighted_loss": 3903.2627206426114,
+      "training_seconds": 113.78100627300023,
+      "peak_gpu_gib": 3.8709425926208496,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.7140694789438821
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5419674243153655
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4786408893307331
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.432510949075287
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.4034669330153623
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.38395041475454833
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3670208708469325
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.35151861677256946
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.506233303650935,
+      "macro_accuracy": 0.5082511473488917,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.82803896399992
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5714285714285714,
+      "macro_accuracy": 0.5714285714285714,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.948051948051948,
+      "evaluation_session_seconds": 4.673334316000023
+    },
+    "subset_tokens": 564292,
+    "token_mismatch": 0.0007442955065816989
+  },
+  {
+    "run": "b3_semantic_s17",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_semantic_s17",
+      "subset_sha256": "b631e45e4d0ce7c705e47233906a169a9c3751b39bef4f4ec525ab6abcd34dd4",
+      "optimizer_seed": 17
+    },
+    "block": 3,
+    "method": "semantic",
+    "seed": 17,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564712,
+      "target_tokens": 11104,
+      "padded_positions": 573968,
+      "weighted_loss": 3774.0730083817616,
+      "training_seconds": 119.51438780699937,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6931502591134765
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5290106901719892
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.46808134793639045
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4261243902993767
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3917629927150755
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3668179442264097
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.3523144746735648
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3398840965761673
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5503116651825467,
+      "macro_accuracy": 0.5486589851251507,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 134.92406030099983
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.6233766233766234,
+      "macro_accuracy": 0.6233766233766234,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 4.7821310229996925
+    },
+    "subset_tokens": 564712,
+    "token_mismatch": 0.0007442955065816989
+  },
+  {
+    "run": "b3_semantic_s42",
+    "identity": {
+      "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+      "environment": {
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "transformers": "4.57.6",
+          "peft": "0.18.1",
+          "accelerate": "1.12.0",
+          "huggingface-hub": "0.36.2",
+          "numpy": "2.3.5",
+          "scipy": "1.16.3",
+          "scikit-learn": "1.8.0",
+          "tokenizers": "0.22.2",
+          "python": "3.13.18"
+        },
+        "gpu": "Tesla T4",
+        "cuda": "13.0",
+        "capability": [
+          7,
+          5
+        ]
+      },
+      "run": "b3_semantic_s42",
+      "subset_sha256": "b631e45e4d0ce7c705e47233906a169a9c3751b39bef4f4ec525ab6abcd34dd4",
+      "optimizer_seed": 42
+    },
+    "block": 3,
+    "method": "semantic",
+    "seed": 42,
+    "training": {
+      "next_update": 77,
+      "successful_updates": 77,
+      "skipped_updates": 0,
+      "seen_tokens": 564712,
+      "target_tokens": 11104,
+      "padded_positions": 573904,
+      "weighted_loss": 3796.8420442417264,
+      "training_seconds": 120.04802668000048,
+      "peak_gpu_gib": 4.047171592712402,
+      "history": [
+        {
+          "update": 10,
+          "assistant_loss": 0.6959066622480338
+        },
+        {
+          "update": 20,
+          "assistant_loss": 0.5375296551039926
+        },
+        {
+          "update": 30,
+          "assistant_loss": 0.4795301461495876
+        },
+        {
+          "update": 40,
+          "assistant_loss": 0.4315252575513427
+        },
+        {
+          "update": 50,
+          "assistant_loss": 0.3977502649497941
+        },
+        {
+          "update": 60,
+          "assistant_loss": 0.3737891417635165
+        },
+        {
+          "update": 70,
+          "assistant_loss": 0.35233220263722526
+        },
+        {
+          "update": 77,
+          "assistant_loss": 0.3419346221399249
+        }
+      ]
+    },
+    "probe": {
+      "micro_accuracy": 0.5244879786286732,
+      "macro_accuracy": 0.5261823389642939,
+      "examples": 2246,
+      "valid_json": 1.0,
+      "schema_ok": 1.0,
+      "evaluation_session_seconds": 135.24265526299996
+    },
+    "unrestricted_panel": {
+      "micro_accuracy": 0.5324675324675324,
+      "macro_accuracy": 0.5324675324675324,
+      "examples": 77,
+      "valid_json": 1.0,
+      "schema_ok": 0.935064935064935,
+      "evaluation_session_seconds": 5.432059348999246
+    },
+    "subset_tokens": 564712,
+    "token_mismatch": 0.0007442955065816989
+  }
+]

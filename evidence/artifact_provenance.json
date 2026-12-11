@@ -1,0 +1,35 @@
+[
+  {
+    "artifact": "banking77_transfer_results.zip",
+    "sha256": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+    "included": false,
+    "reason": "Original adapter/optimizer archive retained privately; normalized prediction evidence exported."
+  },
+  {
+    "artifact": "banking77_continuation_results.zip",
+    "sha256": "a63b954f2672187f3bff36e49bcc75180dc7096ec8c1b0600ac14cf80010a04a",
+    "included": false,
+    "reason": "Original adapters and trusted optimizer checkpoints excluded; prediction evidence exported."
+  },
+  {
+    "artifact": "lora_support_run.zip",
+    "sha256": "adb6e7f753d01135c659d2d1efdca72d233c984d49ca640dc95979e05c434391",
+    "included": false,
+    "seed": 42,
+    "reason": "Report/config exported; duplicate uploads not counted as independent runs."
+  },
+  {
+    "artifact": "lora_support_run (1).zip",
+    "sha256": "1509b0faa4cb1c207cacf4d09062ac50a478c76321b4a938c4fb255f911b8a8b",
+    "included": false,
+    "seed": 17,
+    "reason": "Report/config exported; duplicate uploads not counted as independent runs."
+  },
+  {
+    "artifact": "lora_support_run (2).zip",
+    "sha256": "949d12b5621500c0990fd65f3c504308e533e1416f18b6745632183903309ae0",
+    "included": false,
+    "seed": 123,
+    "reason": "Report/config exported; duplicate uploads not counted as independent runs."
+  }
+]

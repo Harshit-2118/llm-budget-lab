@@ -1,0 +1,50 @@
+[
+  {
+    "notebook": "lab01_train_your_first_lm.ipynb",
+    "original_sha256": "5db5a36cdd70c32777c1dd75ce9206f8748512f667e39923b5d5fa22ab90d01b",
+    "packaged_sha256": "8a5c60eed1ac0151111a8289326848c3a1451522eaa58a089bd59f96e2921eb1",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab02_context_experiment.ipynb",
+    "original_sha256": "5da7d03bf7309856720f69abd1985035ffecd0b15b949e952a559f7fca20f48a",
+    "packaged_sha256": "cd1729882290a7f78b2fb714468bdc215a030f88534f2956b84c2bb52bfea4ea",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab03_lora_finetuning_t4.ipynb",
+    "original_sha256": "81d35ab404e1a94d4cf795046def88b204753be022f788bb55851150e5e4e9f4",
+    "packaged_sha256": "30c163d6f4656bd7ad9fe1a4c1aaf50f4bb4147655c9a121384784ad52f543c4",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab04_banking77_token_budget.ipynb",
+    "original_sha256": "9b97ca1d8b164b6a564a4f8dd7bca9ced2403b02227af53cd025a2a482955ed0",
+    "packaged_sha256": "4a8dd5d550175e0b17f97e43dd590e1dcc64affba521fac0bb8a194308817847",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab05_label_decoding_check.ipynb",
+    "original_sha256": "16371ed0981ac624926d356d95cbc5ea6fe820d9f5505d08beb69360811413d0",
+    "packaged_sha256": "c501ccd49e59db4a8834de7a4904e38b578d813b225b5c67a2c1a7452807a145",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab06_banking77_adapter_allocation.ipynb",
+    "original_sha256": "e87165997e50c55d0b491c9928005fb138bcd7d2bbca867bf4b36d37fc112d39",
+    "packaged_sha256": "16eab34349c593d63125add29016ee5b15bc9a7e724e5a0d372a28b5bea9f2a8",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab07_banking77_selector_transfer.ipynb",
+    "original_sha256": "cded10366d295f39cd0c0bc75abf5a480cee7dd5c514ef6ef04ce50a797bc181",
+    "packaged_sha256": "5199f7c124a9dbf0e37e0dfdac5eb96c966f8538ab1453f7134b12b2e1afe949",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  },
+  {
+    "notebook": "lab08_banking77_six_continuations.ipynb",
+    "original_sha256": "d79f2f999988d6114e4da4bc5055778f9adfaeed392d6f82487e8251ce07664a",
+    "packaged_sha256": "965d3fcbc0f5bce66ba8f1f679394b583843530dffdb20540b57365f4c82d132",
+    "changes": "Outputs, execution counts and cloud metadata removed; archive-status banner added; code cell bodies preserved."
+  }
+]

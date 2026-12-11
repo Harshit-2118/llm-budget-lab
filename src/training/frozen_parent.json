@@ -1,0 +1,70 @@
+{
+  "parent_archive_sha256": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+  "parent_study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+  "required_files": {
+    "prepared.json": "218efa3897f8b62f8e9f7b7c920cc505e4ce8d4bd0b8bf21b6164458815f4a89",
+    "data.json": "65224fd6049ad30cb3cb3acbccb616dbcf4ca0d4eddb982cb1407a8dbf533472",
+    "manifests.json": "b7406326ca60c4cd05ff8ae69c02abdec9fdd4ee6b6a4bbfa65696505926804c",
+    "encoded_reference.json.gz": "efd37bf1bc860150b094df654377b08edcb528d80a40e64eb76ae0350197994b",
+    "gpu_environment.json": "d9ad44cf14bc4f5aa1b55046d910fcc13c082c97ccdbe685d4632fcf0f1df677",
+    "runs/b1_random_s17/training_state.pt": "f7c67d18f3e67a48e7aea5d2a031950c58fa78a8bf5ee35a37384c6be5cda30d",
+    "runs/b1_random_s17/result.json": "d062ce0d8809265654a202fcc5bb7b7718e472ce4d53b702110051f551f97466",
+    "runs/b1_random_s17/training_metrics.json": "ae865ce9c5514ee5033f2609660304d376c168ee8bfd477c285d84a82732a4e4",
+    "runs/b1_random_s17/probe_constrained.jsonl": "061b7c68df9c14244bf0b1c37a328617355e898101deb64f385fe6b40310359b",
+    "runs/b1_random_s17/adapter/adapter_model.safetensors": "74acabdb712a99f7a3822897731ddb2dbb632d1e11d840d7f8c0ab57786e6db9",
+    "runs/b1_random_s17/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07",
+    "runs/b1_random_s42/training_state.pt": "b754f3c9f7e6df7922f18fc7ab5f4a4ff4f04a3dc897887dbb9960e47234bf71",
+    "runs/b1_random_s42/result.json": "71f2d77cad12cbf8d76efb27ae4ca515bd3e477ae4ff98c7dae2aec85076f484",
+    "runs/b1_random_s42/training_metrics.json": "8c863e4f6848821b449370043ca2ecbb09570861b5b3c6a19216c393861ec1fd",
+    "runs/b1_random_s42/probe_constrained.jsonl": "b3046769375c218686c01d575b60ec750c90a5af6e4e96b6b7c1d42d1d340ad2",
+    "runs/b1_random_s42/adapter/adapter_model.safetensors": "eab2ea99370eca78299f9c6f2c21d5a54a633540d133a4f5b82ba1050cf92665",
+    "runs/b1_random_s42/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07",
+    "runs/b1_lexical_s17/training_state.pt": "276cdecbb9fbadef04bb2cb44522993d27c8f25e56c1d23aae828537c62b55eb",
+    "runs/b1_lexical_s17/result.json": "98fbee166bee1cde0c32d238a36030c889a12905d39713bcc82a97e9f7cebfd5",
+    "runs/b1_lexical_s17/training_metrics.json": "385cf2e50f9ca85271c3f93e1111edf3dcd71b4cb4138555185c7c438e73a522",
+    "runs/b1_lexical_s17/probe_constrained.jsonl": "f29d8ea07b12b60a7ccf177d74c7cfc36eb35a305272bd82bcad038402e298aa",
+    "runs/b1_lexical_s17/adapter/adapter_model.safetensors": "316c92597c57020408d1faead42f6bfaacfe115650739994d25281b60995a5cd",
+    "runs/b1_lexical_s17/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07",
+    "runs/b1_lexical_s42/training_state.pt": "63f62976ee77b1baeaad81beb5141a904f05ee4e47b05f43259315c2c996cb0e",
+    "runs/b1_lexical_s42/result.json": "7cd2008fd23d172b041f91e1d9cc8b97aa4bd838cdda5abdd89cb6a0a61cd89b",
+    "runs/b1_lexical_s42/training_metrics.json": "dfed5a8c0f62bbb2ef0af1ba16c93073713444ea185831d0a7e1598a8bd44a4a",
+    "runs/b1_lexical_s42/probe_constrained.jsonl": "005838c4af5e70ae778cd7da0687ff06249dbeb4f93d86c82e73512f96f9e0d8",
+    "runs/b1_lexical_s42/adapter/adapter_model.safetensors": "7c34cc929c86a95833de271e4f22031bed131c7128eba91eabc87ece8e8d5ef9",
+    "runs/b1_lexical_s42/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07",
+    "runs/b1_semantic_s17/training_state.pt": "9af3cae81859800de9666ae6d70cb72cfb9758f9842c0e2a8d1a6dc1bc043d50",
+    "runs/b1_semantic_s17/result.json": "9ac71caaee53463b13c932173fa3d8bb6f2f467ce5eaa5ce90d7460978d9354b",
+    "runs/b1_semantic_s17/training_metrics.json": "b159fdb89774ec23b648ca0938abe00c710a3f293d8168ae4d23874aa5879fa0",
+    "runs/b1_semantic_s17/probe_constrained.jsonl": "9a431ac4a45c1c9b2d2ef500b542b18aff467a789533d2ad5be62c97f9d21138",
+    "runs/b1_semantic_s17/adapter/adapter_model.safetensors": "aec02273563117a3d3a8271f0b7468a65149ff1b1ebf4caf1dbd86d1d6c271c8",
+    "runs/b1_semantic_s17/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07",
+    "runs/b1_semantic_s42/training_state.pt": "196a1e4e060360fbc9cdb2aaf647865645bd9779fd18f9e5507cac5a7e851acd",
+    "runs/b1_semantic_s42/result.json": "15add9c17ba97c91486bc6f6237f46f11e83ff7762dc730897a12a7d7d210b84",
+    "runs/b1_semantic_s42/training_metrics.json": "f7844e178c7c6cdf0d857c0d5f77fccf1b81c94ad668d689bf44818e76dff754",
+    "runs/b1_semantic_s42/probe_constrained.jsonl": "d841c85a9af21348de93ceb8d8238a16c5600eb8b803f26aa21ad4d1d41ff683",
+    "runs/b1_semantic_s42/adapter/adapter_model.safetensors": "ebd0aefc35164881f1cc2899bbe36050f496ea82b9b6e6e77ccc543612ff0dde",
+    "runs/b1_semantic_s42/adapter/adapter_config.json": "27ad1b00d960f54f2b241b4407ea4d18f16d0d541fcea1ccc54c41d12779be07"
+  },
+  "gpu_identity": {
+    "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+    "environment": {
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.6",
+        "peft": "0.18.1",
+        "accelerate": "1.12.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.8.0",
+        "tokenizers": "0.22.2",
+        "python": "3.13.18"
+      },
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "capability": [
+        7,
+        5
+      ]
+    }
+  }
+}

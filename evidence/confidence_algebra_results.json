@@ -1,0 +1,41 @@
+{
+  "status": "constructed algebraic examples; no LLM call or empirical calibration claim",
+  "local_tree": {
+    "A": 0.6,
+    "B": 0.4
+  },
+  "raw_complete_label_likelihood": {
+    "A": 0.06,
+    "B": 0.36000000000000004
+  },
+  "globally_conditioned": {
+    "A": 0.14285714285714285,
+    "B": 0.8571428571428572
+  },
+  "undo_local_mask": {
+    "A": 0.06,
+    "B": 0.36000000000000004
+  },
+  "rank_reversal": {
+    "local_winner": "A",
+    "global_winner": "B"
+  },
+  "identical_postmask_scores": {
+    "first": {
+      "A": 0.9,
+      "B": 0.1
+    },
+    "second": {
+      "A": 0.9,
+      "B": 0.10000000000000002
+    },
+    "first_legal_mass": 1.0,
+    "second_legal_mass": 0.009999999999999998
+  },
+  "interpretation": [
+    "Multiplying back every path normalizer recovers the existing raw sequence likelihood exactly.",
+    "Locally normalized trie probabilities need not equal global conditioning on complete legal strings.",
+    "Post-mask scores alone cannot identify probability mass removed by the mask.",
+    "None of these algebraic identities estimates correctness risk or establishes calibration."
+  ]
+}

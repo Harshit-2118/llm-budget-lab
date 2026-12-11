@@ -1,0 +1,52 @@
+{
+  "study": "banking77_transfer_v1",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "block_seeds": [
+    1101,
+    2202,
+    3303
+  ],
+  "optimizer_seeds": [
+    17,
+    42
+  ],
+  "probe_seed": 411,
+  "historical_selection_seed": 101,
+  "core_per_intent": 4,
+  "selected_per_intent": 16,
+  "length_strata": 4,
+  "additions_per_stratum": 3,
+  "max_token_mismatch": 0.01,
+  "epochs": 1,
+  "learning_rate": 0.0002,
+  "micro_batch": 2,
+  "accumulation": 8,
+  "eval_batch": 16,
+  "max_new_tokens": 32,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "weight_decay": 0.01,
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_epsilon": 1e-08,
+  "clip_norm": 1.0,
+  "checkpoint_every_updates": 10,
+  "encoder_max_tokens": 256,
+  "encoder_batch": 64,
+  "primary_decoder": "greedy_canonical_json_trie",
+  "primary_split": "historical_exploratory_probe_2246",
+  "unrestricted_split": "one_fixed_development_query_per_intent_77",
+  "checkpoint_rule": "fixed_final_one_pass_no_validation_selection",
+  "tie_rule": "method_order_random_lexical_semantic",
+  "status": "exploratory diagnostic; not a novel method or preregistration"
+}

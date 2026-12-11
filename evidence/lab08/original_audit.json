@@ -1,0 +1,157 @@
+{
+  "status": "PASS: archive, parent lineage, metadata, adapter headers and raw prediction audit; no model/optimizer replay",
+  "archive_sha256": "a63b954f2672187f3bff36e49bcc75180dc7096ec8c1b0600ac14cf80010a04a",
+  "parent_archive_sha256": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+  "completed_continuations": 6,
+  "endpoint_results": 18,
+  "development_predictions": 6930,
+  "new_probe_predictions": 13476,
+  "reused_epoch1_probe_predictions": 13476,
+  "additional_successful_updates": 1386,
+  "cumulative_successful_updates": 1848,
+  "skipped_updates": 0,
+  "newly_saved_adapters": 12,
+  "unique_new_adapter_hashes": 12,
+  "means": [
+    {
+      "method": "random",
+      "epoch": 1,
+      "development_macro": 0.5454545454545454,
+      "probe_macro": 0.5138446766266316
+    },
+    {
+      "method": "random",
+      "epoch": 2,
+      "development_macro": 0.6402597402597403,
+      "probe_macro": null
+    },
+    {
+      "method": "random",
+      "epoch": 4,
+      "development_macro": 0.7051948051948054,
+      "probe_macro": 0.6922053510399375
+    },
+    {
+      "method": "lexical",
+      "epoch": 1,
+      "development_macro": 0.5467532467532468,
+      "probe_macro": 0.5221950981349477
+    },
+    {
+      "method": "lexical",
+      "epoch": 2,
+      "development_macro": 0.6545454545454545,
+      "probe_macro": null
+    },
+    {
+      "method": "lexical",
+      "epoch": 4,
+      "development_macro": 0.731168831168831,
+      "probe_macro": 0.708780880773362
+    },
+    {
+      "method": "semantic",
+      "epoch": 1,
+      "development_macro": 0.5623376623376624,
+      "probe_macro": 0.5201957816619471
+    },
+    {
+      "method": "semantic",
+      "epoch": 2,
+      "development_macro": 0.6662337662337663,
+      "probe_macro": null
+    },
+    {
+      "method": "semantic",
+      "epoch": 4,
+      "development_macro": 0.6974025974025974,
+      "probe_macro": 0.6882474042248479
+    }
+  ],
+  "seed_contrasts": [
+    {
+      "seed": 17,
+      "epoch": 1,
+      "method": "lexical",
+      "minus_random": 0.01215538847117792
+    },
+    {
+      "seed": 17,
+      "epoch": 1,
+      "method": "semantic",
+      "minus_random": 0.006926406926407003
+    },
+    {
+      "seed": 17,
+      "epoch": 4,
+      "method": "lexical",
+      "minus_random": 0.0043290043290044045
+    },
+    {
+      "seed": 17,
+      "epoch": 4,
+      "method": "semantic",
+      "minus_random": -0.019387755102040716
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "method": "lexical",
+      "minus_random": 0.004545454545454519
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "method": "semantic",
+      "minus_random": 0.005775803144224212
+    },
+    {
+      "seed": 42,
+      "epoch": 4,
+      "method": "lexical",
+      "minus_random": 0.028822055137844638
+    },
+    {
+      "seed": 42,
+      "epoch": 4,
+      "method": "semantic",
+      "minus_random": 0.011471861471861522
+    }
+  ],
+  "added_training_minutes": 36.82285421306662,
+  "initial_training_minutes": 11.993706106966659,
+  "evaluation_minutes": 22.33722929291669,
+  "peak_training_gpu_gib": 4.047171592712402,
+  "gpu_identity": {
+    "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+    "environment": {
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.6",
+        "peft": "0.18.1",
+        "accelerate": "1.12.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.8.0",
+        "tokenizers": "0.22.2",
+        "python": "3.13.18"
+      },
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "capability": [
+        7,
+        5
+      ]
+    }
+  },
+  "limitations": [
+    "One fixed block and two optimizer seeds; not population evidence or an independent confirmation.",
+    "Probe and development data already explored; no official test.",
+    "No epoch-2 probe predictions; development comparisons use the same 385 items.",
+    "Saved metadata and prediction recomputation do not independently prove optimizer execution or replay logits.",
+    "Checkpoint containers passed CRC; .pt contents were not deserialized.",
+    "Raw confidence/logits were not saved; new confidence-transfer claims cannot be tested from text predictions alone.",
+    "Training cost has increased fourfold in token/update exposure; duration gain is not a free method improvement."
+  ]
+}

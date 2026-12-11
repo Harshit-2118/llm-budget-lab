@@ -1,0 +1,14 @@
+{
+  "_format": "list_parts",
+  "files": [
+    "manifests/b1_random.json",
+    "manifests/b1_lexical.json",
+    "manifests/b1_semantic.json",
+    "manifests/b2_random.json",
+    "manifests/b2_lexical.json",
+    "manifests/b2_semantic.json",
+    "manifests/b3_random.json",
+    "manifests/b3_lexical.json",
+    "manifests/b3_semantic.json"
+  ]
+}

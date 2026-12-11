@@ -1,0 +1,7 @@
+method,optimizer_seed,development_changed_correctness,development_wrong_to_right,development_right_to_wrong
+random,17,93,77,16
+random,42,100,81,19
+lexical,17,88,79,9
+lexical,42,100,86,14
+semantic,17,85,65,20
+semantic,42,95,77,18

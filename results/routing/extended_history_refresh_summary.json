@@ -1,0 +1,94 @@
+{
+  "status": "post-screen exploratory feasibility probe; historical outcomes reused",
+  "rows": 1092,
+  "aggregate": [
+    {
+      "policy": "frozen_epoch2_router",
+      "budget": 0,
+      "conditions": 6,
+      "mean_gain_pp": -0.16233766233766933,
+      "mean_route_fraction": 0.06515286435143959
+    },
+    {
+      "policy": "full_epoch4_refit",
+      "budget": 385,
+      "conditions": 6,
+      "mean_gain_pp": -0.602453102453108,
+      "mean_route_fraction": 0.11642920747996438
+    },
+    {
+      "policy": "uniform",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_pp": -1.958234330414787,
+      "mean_route_fraction": 0.21918596022558626
+    },
+    {
+      "policy": "uniform",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_pp": -1.8388273172107807,
+      "mean_route_fraction": 0.2170080142475512
+    },
+    {
+      "policy": "uniform",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_pp": -1.27996940402956,
+      "mean_route_fraction": 0.17740798456515286
+    },
+    {
+      "policy": "boundary",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_pp": -0.1334776334776374,
+      "mean_route_fraction": 0.03791926387652122
+    },
+    {
+      "policy": "boundary",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_pp": -0.02525252525252634,
+      "mean_route_fraction": 0.04007123775601069
+    },
+    {
+      "policy": "boundary",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_pp": 0.018037518037515115,
+      "mean_route_fraction": 0.04036806173938855
+    },
+    {
+      "policy": "past_correctness_flip",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_pp": -0.9917298657900211,
+      "mean_route_fraction": 0.13064707628376374
+    },
+    {
+      "policy": "past_correctness_flip",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_pp": -0.6377876509455506,
+      "mean_route_fraction": 0.09868284357376075
+    },
+    {
+      "policy": "past_correctness_flip",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_pp": -0.7416078073972876,
+      "mean_route_fraction": 0.10512392401306027
+    }
+  ],
+  "hidden_future_label_checks": 54,
+  "seconds": 8.298128498999972,
+  "gpu_used": false,
+  "new_llm_calls": 0,
+  "limitations": [
+    "One task, one subset block, two optimizer seeds; repeated query seeds are not new independent experiments.",
+    "Sparse-feature ridge gates; no MiniLM confidence or new model inference.",
+    "Epoch-1/2 inference over the historical panel is assumed already paid and available to every policy.",
+    "An unchanged historical panel is a restriction; this is not new-traffic zero-history transfer.",
+    "Query policies and ridge corrections are baselines; novelty remains unestablished."
+  ]
+}

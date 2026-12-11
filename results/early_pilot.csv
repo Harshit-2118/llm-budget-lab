@@ -1,0 +1,9 @@
+seed,decoder,condition,n,correct,accuracy,schema_correct,source_versions
+42,unrestricted,small_repeat,385,201,0.522077922077922,358,transformers=4.57.6;peft=0.18.1
+42,unrestricted,larger_unique,385,201,0.522077922077922,355,transformers=4.57.6;peft=0.18.1
+42,constrained,small_repeat,385,210,0.5454545454545454,385,transformers=5.24.1;peft=0.22.0
+42,constrained,larger_unique,385,210,0.5454545454545454,385,transformers=5.24.1;peft=0.22.0
+17,unrestricted,small_repeat,385,202,0.5246753246753246,359,transformers=4.57.6;peft=0.18.1
+17,unrestricted,larger_unique,385,201,0.522077922077922,348,transformers=4.57.6;peft=0.18.1
+17,constrained,small_repeat,385,211,0.548051948051948,385,transformers=5.24.1;peft=0.22.0
+17,constrained,larger_unique,385,214,0.5558441558441558,385,transformers=5.24.1;peft=0.22.0

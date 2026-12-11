@@ -1,0 +1,17 @@
+{
+  "local_sha256": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+  "pinned_remote_etag": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "remote_commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "remote_size": 90868376,
+  "matches": false,
+  "downloaded_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "shared_tensors": 103,
+  "differing_tensors": 0,
+  "max_abs_tensor_difference": 0,
+  "only_local_keys": [],
+  "only_remote_keys": [
+    "embeddings.position_ids"
+  ],
+  "extra_remote_buffer_is_standard_positions": true,
+  "shared_tensor_values_verified": true
+}

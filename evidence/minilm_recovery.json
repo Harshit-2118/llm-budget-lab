@@ -1,0 +1,76 @@
+{
+  "identity": {
+    "parent_sha256": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "local_model_files": {
+      "config.json": "4599e8a5d74ed192b70919aa02124c2d68580070b22e89db956c0353618bccd9",
+      "model.safetensors": "1377e9af0ca0b016a9f2aa584d6fc71ab3ea6804fae21ef9fb1416e2944057ac",
+      "special_tokens_map.json": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+      "tokenizer_config.json": "ccb4eb21a03e1442ee5c3f85431b9c307960a04579942537d74778dc8080a48c",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "max_length": 256,
+    "pooling": "attention-mask weighted mean, L2 normalized",
+    "dtype": "float32",
+    "batch_size": 64
+  },
+  "cache_used": true,
+  "encoded_rows": 9999,
+  "encoder_seconds": 79.349560747,
+  "truncated": 0,
+  "verification": [
+    {
+      "subset": "b1_random",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b1_lexical",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b1_semantic",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b2_random",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b2_lexical",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b2_semantic",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b3_random",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b3_lexical",
+      "matches": 2631,
+      "total": 2631
+    },
+    {
+      "subset": "b3_semantic",
+      "matches": 2631,
+      "total": 2631
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "score_note": "Cosine similarities and margins are not calibrated correctness probabilities."
+}

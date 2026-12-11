@@ -1,0 +1,13 @@
+run,split,both_wrong,both_correct,epoch4_only,epoch1_only
+b1_random_s17,development,96,196,77,16
+b1_random_s17,probe,595,1082,488,81
+b1_random_s42,development,96,189,81,19
+b1_random_s42,probe,585,1025,519,117
+b1_lexical_s17,development,90,207,79,9
+b1_lexical_s17,probe,581,1107,469,89
+b1_lexical_s42,development,94,191,86,14
+b1_lexical_s42,probe,581,1088,511,66
+b1_semantic_s17,development,101,199,65,20
+b1_semantic_s17,probe,591,1051,474,130
+b1_semantic_s42,development,94,196,77,18
+b1_semantic_s42,probe,561,1035,529,121

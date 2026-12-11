@@ -1,0 +1,7 @@
+method,seed,n,wrong_to_right,right_to_wrong,both_correct,both_wrong
+random,17,2246,488,81,1082,595
+random,42,2246,519,117,1025,585
+lexical,17,2246,469,89,1107,581
+lexical,42,2246,511,66,1088,581
+semantic,17,2246,474,130,1051,591
+semantic,42,2246,529,121,1035,561

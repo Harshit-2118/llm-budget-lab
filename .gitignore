@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+local_data/
+reproduced/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+.ipynb_checkpoints/
+.DS_Store

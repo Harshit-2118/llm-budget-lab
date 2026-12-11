@@ -1,0 +1,97 @@
+{
+  "status": "retrospective exploratory CPU diagnostic; no new LLM inference or novel-method claim",
+  "input_sha256": {
+    "upload/banking77_transfer_results.zip": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+    "upload/banking77_continuation_results.zip": "a63b954f2672187f3bff36e49bcc75180dc7096ec8c1b0600ac14cf80010a04a"
+  },
+  "counts": {
+    "paired_rows": 48,
+    "gate_rows": 96,
+    "intent_rows": 924,
+    "unique_development": 385,
+    "unique_probe": 2246
+  },
+  "summaries": [
+    {
+      "consumer": "tfidf",
+      "epoch": 1,
+      "n_fits": 6,
+      "cheap_macro_mean": 0.789484533845436,
+      "llm_macro_mean": 0.5187451854745088,
+      "oracle_gain_pp_mean": 5.542264752791069,
+      "gate_gain_pp_mean": 1.1766157818789387,
+      "gate_route_fraction_mean": 0.1259275749480558,
+      "gate_gains_pp": [
+        2.0779220779220786,
+        1.9229892914103486,
+        0.8259284575073966,
+        0.32809295967189955,
+        1.255411255411254,
+        0.6493506493506551
+      ]
+    },
+    {
+      "consumer": "tfidf",
+      "epoch": 4,
+      "n_fits": 6,
+      "cheap_macro_mean": 0.789484533845436,
+      "llm_macro_mean": 0.6964112120127157,
+      "oracle_gain_pp_mean": 8.440229361281999,
+      "gate_gain_pp_mean": 2.834358623832312,
+      "gate_route_fraction_mean": 0.2848026120510537,
+      "gate_gains_pp": [
+        4.978354978354982,
+        3.961038961038965,
+        0.12303485987696927,
+        2.402597402597406,
+        2.813852813852813,
+        2.7272727272727337
+      ]
+    },
+    {
+      "consumer": "minilm_prototype",
+      "epoch": 1,
+      "n_fits": 6,
+      "cheap_macro_mean": 0.8368149811758836,
+      "llm_macro_mean": 0.5187451854745088,
+      "oracle_gain_pp_mean": 3.2683982683982653,
+      "gate_gain_pp_mean": 0.03607503607503578,
+      "gate_route_fraction_mean": 0.013208667260314633,
+      "gate_gains_pp": [
+        0.21645021645021467,
+        0.21645021645021467,
+        -0.043290043290045155,
+        -0.08658008658009031,
+        0.0,
+        -0.08658008658007921
+      ]
+    },
+    {
+      "consumer": "minilm_prototype",
+      "epoch": 4,
+      "n_fits": 6,
+      "cheap_macro_mean": 0.8368149811758836,
+      "llm_macro_mean": 0.6964112120127157,
+      "oracle_gain_pp_mean": 4.826839826839819,
+      "gate_gain_pp_mean": -0.602453102453108,
+      "gate_route_fraction_mean": 0.11642920747996438,
+      "gate_gains_pp": [
+        -0.4761904761904856,
+        -0.21645021645021467,
+        -1.363636363636378,
+        -0.3896103896103953,
+        -0.303030303030305,
+        -0.8658008658008698
+      ]
+    }
+  ],
+  "seconds": 3.650988042999984,
+  "limitations": [
+    "One selection block, two optimizer seeds; queries reused across runs.",
+    "Oracle chooses with gold labels and is not deployable.",
+    "Gate features exclude LLM outputs and gold labels, but dataset already informed past exploration.",
+    "Ridge alpha and feature design fixed for this diagnostic; no claim exhaustive router tuning.",
+    "Route fraction is not GPU time or energy; timings not measured.",
+    "No probability traces, new checkpoint inference or official test use."
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "status": "PASS: saved-data, configuration and prediction audit; no GPU model replay",
+  "source_zip_sha256": "254c6b825940d7286388eb249cca2ade7f6578fd6ed30276ef7d8eab88208e39",
+  "source_zip_bytes": 159663829,
+  "completed_runs": 18,
+  "successful_updates_total": 1386,
+  "skipped_updates_total": 0,
+  "constrained_predictions": 40428,
+  "unrestricted_predictions": 1386,
+  "cpu_predictions": 47358,
+  "unique_adapter_hashes": 18,
+  "adapter_parameters": 540672,
+  "selection_blocks": 3,
+  "token_mismatch_by_block": [
+    0.0004110836661575372,
+    0.00016819904852454024,
+    0.0007442955065816989
+  ],
+  "aggregate": {
+    "random": {
+      "lora_macro": 0.5161895539715089,
+      "tfidf_macro": 0.763570180863414,
+      "minilm_macro": 0.8160471525133179
+    },
+    "lexical": {
+      "lora_macro": 0.5279367249292062,
+      "tfidf_macro": 0.808414434354284,
+      "minilm_macro": 0.8344123295251115
+    },
+    "semantic": {
+      "lora_macro": 0.5260095585283555,
+      "tfidf_macro": 0.8058398159901919,
+      "minilm_macro": 0.840073126539292
+    }
+  },
+  "lexical_minus_random": 0.01174717095769721,
+  "semantic_minus_random": 0.009820004556846618,
+  "block_results": [
+    {
+      "block": 1,
+      "means": {
+        "random": 0.5138446766266316,
+        "lexical": 0.5221950981349477,
+        "semantic": 0.5201957816619471
+      },
+      "lexical_minus_random": 0.008350421508316108,
+      "semantic_minus_random": 0.006351105035315552
+    },
+    {
+      "block": 2,
+      "means": {
+        "random": 0.5128706506526055,
+        "lexical": 0.5305113432932982,
+        "semantic": 0.5204122318783972
+      },
+      "lexical_minus_random": 0.01764069264069268,
+      "semantic_minus_random": 0.007541581225791738
+    },
+    {
+      "block": 3,
+      "means": {
+        "random": 0.5218533346352896,
+        "lexical": 0.5311037333593724,
+        "semantic": 0.5374206620447222
+      },
+      "lexical_minus_random": 0.009250398724082842,
+      "semantic_minus_random": 0.015567327409432563
+    }
+  ],
+  "paired_runs": [
+    {
+      "block": 1,
+      "seed": 17,
+      "method": "lexical",
+      "macro_difference": 0.01215538847117792,
+      "both_correct": 1054,
+      "both_wrong": 941,
+      "random_only": 109,
+      "selected_only": 142
+    },
+    {
+      "block": 1,
+      "seed": 17,
+      "method": "semantic",
+      "macro_difference": 0.006926406926406892,
+      "both_correct": 1071,
+      "both_wrong": 973,
+      "random_only": 92,
+      "selected_only": 110
+    },
+    {
+      "block": 1,
+      "seed": 42,
+      "method": "lexical",
+      "macro_difference": 0.004545454545454519,
+      "both_correct": 1026,
+      "selected_only": 128,
+      "both_wrong": 976,
+      "random_only": 116
+    },
+    {
+      "block": 1,
+      "seed": 42,
+      "method": "semantic",
+      "macro_difference": 0.005775803144224212,
+      "both_correct": 1013,
+      "both_wrong": 961,
+      "random_only": 129,
+      "selected_only": 143
+    },
+    {
+      "block": 2,
+      "seed": 17,
+      "method": "lexical",
+      "macro_difference": 0.01753246753246751,
+      "both_correct": 1084,
+      "both_wrong": 977,
+      "random_only": 71,
+      "selected_only": 114
+    },
+    {
+      "block": 2,
+      "seed": 17,
+      "method": "semantic",
+      "macro_difference": 0.017748917748917736,
+      "both_correct": 1079,
+      "both_wrong": 974,
+      "selected_only": 117,
+      "random_only": 76
+    },
+    {
+      "block": 2,
+      "seed": 42,
+      "method": "lexical",
+      "macro_difference": 0.017748917748917736,
+      "both_correct": 1059,
+      "both_wrong": 973,
+      "random_only": 87,
+      "selected_only": 127
+    },
+    {
+      "block": 2,
+      "seed": 42,
+      "method": "semantic",
+      "macro_difference": -0.00266575529733426,
+      "both_correct": 1026,
+      "both_wrong": 987,
+      "random_only": 120,
+      "selected_only": 113
+    },
+    {
+      "block": 3,
+      "seed": 17,
+      "method": "lexical",
+      "macro_difference": -0.0012645249487354127,
+      "random_only": 89,
+      "both_wrong": 955,
+      "both_correct": 1117,
+      "selected_only": 85
+    },
+    {
+      "block": 3,
+      "seed": 17,
+      "method": "semantic",
+      "macro_difference": 0.013203463203463217,
+      "both_correct": 1127,
+      "both_wrong": 931,
+      "random_only": 79,
+      "selected_only": 109
+    },
+    {
+      "block": 3,
+      "seed": 42,
+      "method": "lexical",
+      "macro_difference": 0.01976532239690132,
+      "both_correct": 1052,
+      "both_wrong": 980,
+      "selected_only": 129,
+      "random_only": 85
+    },
+    {
+      "block": 3,
+      "seed": 42,
+      "method": "semantic",
+      "macro_difference": 0.01793119161540213,
+      "both_correct": 1041,
+      "both_wrong": 972,
+      "random_only": 96,
+      "selected_only": 137
+    }
+  ],
+  "recommendation_regret": [
+    {
+      "block": 1,
+      "consumer": "tfidf",
+      "cpu_recommendation": "lexical",
+      "lora_best": "lexical",
+      "observed_lora_regret": 0.0
+    },
+    {
+      "block": 1,
+      "consumer": "minilm_prototype",
+      "cpu_recommendation": "semantic",
+      "lora_best": "lexical",
+      "observed_lora_regret": 0.0019993164730005564
+    },
+    {
+      "block": 2,
+      "consumer": "tfidf",
+      "cpu_recommendation": "lexical",
+      "lora_best": "lexical",
+      "observed_lora_regret": 0.0
+    },
+    {
+      "block": 2,
+      "consumer": "minilm_prototype",
+      "cpu_recommendation": "semantic",
+      "lora_best": "lexical",
+      "observed_lora_regret": 0.010099111414900941
+    },
+    {
+      "block": 3,
+      "consumer": "tfidf",
+      "cpu_recommendation": "semantic",
+      "lora_best": "semantic",
+      "observed_lora_regret": 0.0
+    },
+    {
+      "block": 3,
+      "consumer": "minilm_prototype",
+      "cpu_recommendation": "semantic",
+      "lora_best": "semantic",
+      "observed_lora_regret": 0.0
+    }
+  ],
+  "training_minutes": 35.8526156825667,
+  "evaluation_minutes": 42.31995256226663,
+  "largest_seed_span": 0.027204374572795564,
+  "mean_seed_span": 0.01305789726842357,
+  "peak_training_gpu_gib": 4.047171592712402,
+  "gpu_environment": {
+    "study_sha256": "2ee59806eb9e41cc6a40589073625dd96709b2d764778aecd6e53449ced959c3",
+    "environment": {
+      "versions": {
+        "torch": "2.14.1+cu130",
+        "transformers": "4.57.6",
+        "peft": "0.18.1",
+        "accelerate": "1.12.0",
+        "huggingface-hub": "0.36.2",
+        "numpy": "2.3.5",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.8.0",
+        "tokenizers": "0.22.2",
+        "python": "3.13.18"
+      },
+      "gpu": "Tesla T4",
+      "cuda": "13.0",
+      "capability": [
+        7,
+        5
+      ]
+    }
+  },
+  "smoke_pass_checks": [
+    "fresh_adapter_noop",
+    "2_successful_optimizer_updates",
+    "canonical_generation",
+    "adapter_reload_logits"
+  ],
+  "limitations": [
+    "No unpickling or optimizer-state replay: checkpoint tensors were not independently checked.",
+    "Saved predictions/metrics verified, not rerun from model weights.",
+    "Classical encoder pretraining exposure and semantic near-duplicates unresolved.",
+    "Probe previously explored; no official-test inference.",
+    "Three selection blocks and two optimizer seeds; no population confidence interval or significance claim.",
+    "Length-stratum matching and <1% token mismatch; padded compute/time not exactly matched.",
+    "Fixed learning rate and single-pass recipe; not optimized performance per method.",
+    "CPU fixed-feature classifiers and LoRA differ in representation, pretraining, objective and decoder; accuracy gap alone does not prove undertraining."
+  ]
+}

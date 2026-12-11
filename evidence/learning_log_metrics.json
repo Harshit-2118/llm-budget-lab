@@ -1,0 +1,29 @@
+{
+  "provenance": "User-reported console outputs in project conversation; not independently recreated training runs.",
+  "bigram": {
+    "step100_validation": 2.522,
+    "step400_validation": 2.511,
+    "uniform_reference_loss": 4.174
+  },
+  "context": {
+    "context1_validation": 2.541,
+    "context8_validation": 2.027,
+    "parameters_each": 34673,
+    "steps": 1000
+  },
+  "attention": {
+    "masked_earlier_change": 0.0,
+    "unmasked_earlier_change": 28.902039
+  },
+  "transformer": {
+    "parameters": 60353,
+    "step0_validation": 4.362,
+    "step500_validation": 2.204,
+    "step2000_validation": 1.941
+  },
+  "few_shot_synthetic": {
+    "eight_examples_exact": 0.1875,
+    "eight_examples_explicit_contract_exact": 0.46875,
+    "scope": "385-query BANKING77 results are unrelated; these are 32-query synthetic validation diagnostics."
+  }
+}

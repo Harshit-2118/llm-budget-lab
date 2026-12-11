@@ -1,0 +1,14 @@
+{
+  "_format": "list_parts",
+  "files": [
+    "cpu_predictions/b1_random.json",
+    "cpu_predictions/b1_lexical.json",
+    "cpu_predictions/b1_semantic.json",
+    "cpu_predictions/b2_random.json",
+    "cpu_predictions/b2_lexical.json",
+    "cpu_predictions/b2_semantic.json",
+    "cpu_predictions/b3_random.json",
+    "cpu_predictions/b3_lexical.json",
+    "cpu_predictions/b3_semantic.json"
+  ]
+}

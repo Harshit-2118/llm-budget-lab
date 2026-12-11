@@ -1,0 +1,7 @@
+block,consumer,cpu_recommendation,lora_best,observed_lora_regret
+1,tfidf,lexical,lexical,0.0
+1,minilm_prototype,semantic,lexical,0.0019993164730005564
+2,tfidf,lexical,lexical,0.0
+2,minilm_prototype,semantic,lexical,0.010099111414900941
+3,tfidf,semantic,semantic,0.0
+3,minilm_prototype,semantic,semantic,0.0

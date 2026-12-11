@@ -1,0 +1,108 @@
+{
+  "status": "adaptive follow-up after sparse-feature gate; exploratory",
+  "new_llm_inference": false,
+  "gpu_used": false,
+  "tfidf_replay": [
+    {
+      "subset": "b1_random",
+      "matches": 2631,
+      "n": 2631,
+      "maximum_iterations": 39
+    },
+    {
+      "subset": "b1_lexical",
+      "matches": 2631,
+      "n": 2631,
+      "maximum_iterations": 44
+    },
+    {
+      "subset": "b1_semantic",
+      "matches": 2631,
+      "n": 2631,
+      "maximum_iterations": 47
+    }
+  ],
+  "summary": [
+    {
+      "policy": "cheap_only_ridge_switch",
+      "n_conditions": 3,
+      "gain_pp_mean": 0.3318903318903314,
+      "gain_pp_min": 0.303030303030305,
+      "gain_pp_max": 0.3896103896103842,
+      "mean_route_fraction": 0.35856337192045123
+    },
+    {
+      "policy": "signed_gain_positive",
+      "n_conditions": 6,
+      "gain_pp_mean": -0.3643578643578671,
+      "gain_pp_min": -1.2337662337662425,
+      "gain_pp_max": 0.17316017316016952,
+      "mean_route_fraction": 0.14232710002968238
+    },
+    {
+      "policy": "cheap_disagreement",
+      "n_conditions": 6,
+      "gain_pp_mean": -1.6341991341991378,
+      "gain_pp_min": -3.008658008658005,
+      "gain_pp_max": -0.5411255411255533,
+      "mean_route_fraction": 0.23271000296823985
+    },
+    {
+      "policy": "signed_gain_dev_top_10pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -0.1262626262626317,
+      "gain_pp_min": -0.43290043290044045,
+      "gain_pp_max": 0.303030303030305,
+      "mean_route_fraction": 0.08934401899673493
+    },
+    {
+      "policy": "error_only_dev_top_10pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -0.6673881673881721,
+      "gain_pp_min": -1.2337662337662425,
+      "gain_pp_max": 0.0,
+      "mean_route_fraction": 0.08726625111308994
+    },
+    {
+      "policy": "tfidf_margin_dev_low_10pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -1.8024227234753551,
+      "gain_pp_min": -2.207792207792203,
+      "gain_pp_max": -1.3488266119845105,
+      "mean_route_fraction": 0.09795191451469278
+    },
+    {
+      "policy": "signed_gain_dev_top_25pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -0.8656109971899492,
+      "gain_pp_min": -1.4786967418546348,
+      "gain_pp_max": -0.17316017316019172,
+      "mean_route_fraction": 0.24703176016622141
+    },
+    {
+      "policy": "error_only_dev_top_25pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -2.353231563757885,
+      "gain_pp_min": -3.116883116883118,
+      "gain_pp_max": -1.55844155844157,
+      "mean_route_fraction": 0.23434253487681808
+    },
+    {
+      "policy": "tfidf_margin_dev_low_25pct",
+      "n_conditions": 6,
+      "gain_pp_mean": -4.08654211285791,
+      "gain_pp_min": -5.021645021645027,
+      "gain_pp_max": -3.386876281613127,
+      "mean_route_fraction": 0.23137429504303944
+    }
+  ],
+  "seconds": 3.805395782000005,
+  "limits": [
+    "SVM decision scores are margins, not calibrated probabilities.",
+    "All gates fit only 385 development queries; aggregate six runs share the same queries.",
+    "Follow-up chosen after sparse gate results; no confirmatory claim.",
+    "Quantile thresholds fixed on development; actual probe call rates vary.",
+    "Cheap-only switch is compared independently; no double-fit stacked gate.",
+    "No wall-clock inference speed or GPU saving measured."
+  ]
+}

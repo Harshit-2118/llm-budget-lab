@@ -1,0 +1,4652 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "device": "cpu",
+  "method": "Frozen attention-mask mean-pooled, L2-normalized embeddings; nearest L2-normalized class mean by cosine similarity",
+  "protocol": "No encoder fine-tuning or validation hyperparameter selection. Each class mean uses only that condition\u2019s selected training examples. Different pretrained representation/model from the LLM; not compute-matched.",
+  "source_zip_sha256": "9b16837b738d156b7e411f01a40aeab6793a5e3bea618759555fbf45604f48e1",
+  "model_load_seconds": 23.641400905999944,
+  "embedding_seconds_all_conditions_and_validation": 4.932806539000012,
+  "unique_texts_encoded": 1617,
+  "texts_truncated_at_256_tokens": 0,
+  "conditions": {
+    "small_subset": {
+      "train_examples": 308,
+      "accuracy": 0.7428571428571429,
+      "correct": 286,
+      "prototype_and_prediction_seconds": 0.017946240000128455,
+      "predictions": [
+        {
+          "text": "Can I check my recent refund in my statement?",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I can't see my refund on my account",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I'm expecting a refund but it's no where to be seen",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "Why isn't a refund showing on my statement?",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "how does my statement get updated so i know when a refund will reflect on my balance",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I want to activate my new card.",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "Is my new card activated?",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "What is the proper way to activate a card?",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "I am having trouble activating my card.",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "I tried activation my card and it didn't employment",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "At what age can my children use your service?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "How old do kids have to be to open an account?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "Can I make an account for my daughter?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "How can I open an account for my children?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "I have kids and I'm curious at what age could they start to use your service.",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "Am I able to use Apple Pay?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Can I use my apple watch to top up?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Can I use my Apple Watch to pay for gas?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Why can't I get my top up to work in Apple Pay?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "My Google pay top up isn't working. Help.",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Where can I find a Mastercard ATM?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "I need help from someone in your department with finding my nearest ATM.",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "What kind of ATMs would this card be accepted at?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "Am I limited to what ATM I can use my card?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "Where is the nearest Mastercard ATM?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "where can i located the auto top up function?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "Can I auto-top up?  How do I do it?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "Can it add money automatically while travelling",
+          "target": "automatic_top_up",
+          "prediction": "receiving_money",
+          "exact": false
+        },
+        {
+          "text": "How can I setup automatic top-up?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "What is the limit on Auto top?",
+          "target": "automatic_top_up",
+          "prediction": "top_up_limits",
+          "exact": false
+        },
+        {
+          "text": "After I transferred money the balance remained the same.",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "My balance doesn't include my latest transfer",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "Is something wrong with my account, my balance didn't change after I transferred some money",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "It has been a couple of hours but I do not see my balance updated, can you help?",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": false
+        },
+        {
+          "text": "I had transferred some money but the balance hasn't changed.",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "My balance was not updated with my checque or cash deposit.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "Why did the cash deposit not show up in my account?",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I sent a cheque a few days ago and i noticed that no money has been put on my account. Can you please tell me the situation of my account?",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I deposited a cheque a week ago but have yet to receive the cash.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I am still currently waiting for the cash that has been deposited into the account this morning.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "It's not letting me transfer money to my beneficiery.",
+          "target": "beneficiary_not_allowed",
+          "prediction": "beneficiary_not_allowed",
+          "exact": true
+        },
+        {
+          "text": "Why  am I being told this  transfer will not  go thru",
+          "target": "beneficiary_not_allowed",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "My account transfer was not cleared.",
+          "target": "beneficiary_not_allowed",
+          "prediction": "cancel_transfer",
+          "exact": false
+        },
+        {
+          "text": "I am trying  to  transfer and  it has been  stopped why is  that",
+          "target": "beneficiary_not_allowed",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "Why can't I use this beneficiary?",
+          "target": "beneficiary_not_allowed",
+          "prediction": "beneficiary_not_allowed",
+          "exact": true
+        },
+        {
+          "text": "I would like to cancel a transfer",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "Is there a way to undo a transaction?",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "I made a transaction this morning but I need to revert it now.",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "It is extremely important that I cancel the transfer I made yesterday and put the money into a different account.  Is this possible?",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "How can I cancel a transfer I made",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "My card is expiring soon.",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "I'm in China and need a new card. Please help.",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "My card is about to expire.  How do I order another?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "My card is about to expired what will happen?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "Will I be sent a new card before mine expires?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "You accepts my card?",
+          "target": "card_acceptance",
+          "prediction": "getting_spare_card",
+          "exact": false
+        },
+        {
+          "text": "Can I use my card for online payments?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "where is card accepted",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "Where is this card accepted?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "Which establishments will accept my card?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "My card hasn't arrived in the mail yet. I ordered it two weeks ago. What can I do?",
+          "target": "card_arrival",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "I need to find out where the card is that I ordered.",
+          "target": "card_arrival",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "Can you tell me if I can track the card you sent me?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "How do I track the card you sent me?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "Is there a way I can get my card expedited?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "i need to expedite my card",
+          "target": "card_delivery_estimate",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "When will it get delivered?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_delivery_estimate",
+          "exact": true
+        },
+        {
+          "text": "How long does it take for cards to be delivered after ordering them?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_delivery_estimate",
+          "exact": true
+        },
+        {
+          "text": "When will I receive my card?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "how long does it take to get my card i am in a rush",
+          "target": "card_delivery_estimate",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "How do I link one of your card that I already have?",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "I want to reactivate my card, I found it after thinking it was lost.",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "I found my lost card in my jacket pocket this morning so I'd like to reactivate it please.",
+          "target": "card_linking",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "How do I add my new card to the app?",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "How do I reactivate a card I thought I lost?",
+          "target": "card_linking",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "HOW LONG THE CARD VALIDITY",
+          "target": "card_not_working",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?",
+          "target": "card_not_working",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Can I use app to reset PIN attempts?",
+          "target": "card_not_working",
+          "prediction": "passcode_forgotten",
+          "exact": false
+        },
+        {
+          "text": "Is my card frozen?",
+          "target": "card_not_working",
+          "prediction": "card_not_working",
+          "exact": true
+        },
+        {
+          "text": "I can't seem to be able to use my card",
+          "target": "card_not_working",
+          "prediction": "card_not_working",
+          "exact": true
+        },
+        {
+          "text": "I was spending cash with my card and got a fee.",
+          "target": "card_payment_fee_charged",
+          "prediction": "cash_withdrawal_charge",
+          "exact": false
+        },
+        {
+          "text": "Why did I have to pay an additional amount when using my card to pay?",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I used my card and there was a fee",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I was charged for using my card?",
+          "target": "card_payment_fee_charged",
+          "prediction": "compromised_card",
+          "exact": false
+        },
+        {
+          "text": "Why was I charged a fee for debit or credit card payment?",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I'm worried that my card has been compromised because I see a payment that I didn't make.",
+          "target": "card_payment_not_recognised",
+          "prediction": "compromised_card",
+          "exact": false
+        },
+        {
+          "text": "There is a strange payment on my card.",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I have an unusual payment in my statement",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "why do I have an unknown payment?",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I see a transaction on my card that I don't recall making?",
+          "target": "card_payment_not_recognised",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "Why is the exchange rate different on my recent purchase?",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "the exchange rate at which my card payment is at is wrong",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "The exchange rate used on your app is really bad. I'm considering closing my account because of it.",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "I question today's exchange rate for rubles into pounds. I was hoping for a better return.",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "Why was the exchange wrong for the item I purchased?",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "The ATM machine ate my card.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "I cannot get my card out of the ATM.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "Please send a new card; the ATM ate mine.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "Why did the ATM take my card and keep it?",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "The ATM did not give me my card back?",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "I have a strange transaction on my account which appears to pertain to a cash withdrawal I made outside Nandos in Leeds.  What is that for?  Is it fraud?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "I hate this ATM, it charged me an extra fee, Why did it charge?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "Why have I all of a sudden been charged for my ATM withdrawal? I thought the withdrawals were free because this is the first time I've ever had this problem.",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "that fee should not be there, you charged my cash for an unnecessary thing.",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "Why am I being charge a fee when using an ATM?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "card_payment_fee_charged",
+          "exact": false
+        },
+        {
+          "text": "I need my card frozen cause it was used without my consent to take money out. It was in an odd place.",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "I am seeing in the App a some cash withdrawal that does not belong to me",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "My account shows that I made a cash withdrawal but I cannot remember doing so!",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What do I do when a charge has been made that I did not make?",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "transaction_charged_twice",
+          "exact": false
+        },
+        {
+          "text": "I see in the app some cash was withdrawn, but it's not mine.",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "Can I change my PIN in Austria?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "I really need to know how to change my pin.",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "Can I get a new pin number at any ATM using my card?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "Your ATM pin can be changed at any VISA or MasterCard ATM with PIN services. Certain countries don't support ATM pin changes.",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "If I am not in the country and I need to change my PIN, how can this be done?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "I think my account has been hacked there are charges on there I don't recognize.",
+          "target": "compromised_card",
+          "prediction": "card_payment_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "What should I do if I think that someone might be using me card?",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "How can I tell if someone else is using my card?",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "I have some transactions on my account I did not make. Can you cancel my card and prevent further use.",
+          "target": "compromised_card",
+          "prediction": "cancel_transfer",
+          "exact": false
+        },
+        {
+          "text": "How do I troubleshoot when contactless doesn't work?",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "Why wouldn't my contactless work for the metro?",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "My contactless is non-functional.",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "I have a contactless that's broken.",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "Any charges applicable for new card?",
+          "target": "contactless_not_working",
+          "prediction": "top_up_by_card_charge",
+          "exact": false
+        },
+        {
+          "text": "What countries can I use the card in?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "I need a new card and I live in the United States.",
+          "target": "country_support",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "Where are you cards supported?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "Do you provide cards to people not in the UK?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "I am in the EU. Can I get one of your cards?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "Why is it saying my card payment is declined when I made it?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "Why has my payment been declined? I paid by card.",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I made a card payment but it didn't work. Why not?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I was out today looking forward to paying with my new card, turns out the payment kept getting declined. This is really sad, what's going on?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "My card payment has failed.",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "The ATM keeps declining my Transaction . I tried two different ATMs already Would you please check if everything is okay with my account?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me why I was declined from getting cash?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "what is my monthly spending limit because i was refused my money at an atm",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Why are my withdrawals suddenly being declined?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": false
+        },
+        {
+          "text": "I got declined when attempting a transfer",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?",
+          "target": "declined_transfer",
+          "prediction": "card_not_working",
+          "exact": false
+        },
+        {
+          "text": "Tell me why my transfer was declined.",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I have a transfer that was declined.",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I am unable to transfer money. I believe it is not working because it states it was declined.",
+          "target": "declined_transfer",
+          "prediction": "beneficiary_not_allowed",
+          "exact": false
+        },
+        {
+          "text": "There was a direct debit I don't recognize.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "There is a potentially fraudulent direct debit on my account.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I saw money was taken out of my account by a seller a while back. I do not recognize the seller, but I'm pretty certain I didn't make that payment. Can you track who the seller is?",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "In my app, a direct debit payment that I didn't do shows up.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I think I was charged by mistake on my debit statement.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What is the max amount of disposable cards I'm allowed.",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "What is the limits on the number of disposable cards I can have?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "On my disposable card, is there a transaction limit?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "Do the disposable cards have any restrictions?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "Can I get a disposable card?  How many can I have?  How often can I use them?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "went somewhere else, need to change details",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "My details need to be changed, how can I do so?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "where can I change my address?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "I am here to change my adress.",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "is there a way to change name?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "When exchanging currencies, is there an extra fee?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "how much do I have to pay for exchange of currency?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "What's the cost for exchanges?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "Can I have a discount if I exchange currency often?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there any type of fee for currency exchange?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "What is the foreign exchange rate you will apply?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Does the exchange rate change?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "How are exchange rates determined?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "How will I know what the exchange rate is?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me your exchange rates?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Is it possible to exchange currencies on the app?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How do I use the app to exchange currencies?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How do I change my AUD into GBP?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "Will you tell me how to exchange USD for GBP in the app?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How to I switch my money for the money used in another country?",
+          "target": "exchange_via_app",
+          "prediction": "transfer_into_account",
+          "exact": false
+        },
+        {
+          "text": "I see an extra $1\u00a0 charge on my statement, why is this?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "How come I was charged a transaction of $1?",
+          "target": "extra_charge_on_statement",
+          "prediction": "transaction_charged_twice",
+          "exact": false
+        },
+        {
+          "text": "Why is there an extra charge of 1 dollar on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "Why do I see an extra \u20ac1 charge on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "I need to know what these extra charges are on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "Why wouldn't a transfer go through?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "What stopped my transfer, from being accepted?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "Why can't I complete the transfer?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "Can you please assist me in completing a transfer? I'm trying and I keep getting an error. I'm trying to purchase a flat and pay the initial mortgage payment. All I keep getting is an error. Can you find out what's happening here?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "My transfer failed to process correctly. Is there a reason this would happen?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "How do I go forth on holding money in multiple currencies?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Can I exchange my money for EUR?",
+          "target": "fiat_currency_support",
+          "prediction": "exchange_via_app",
+          "exact": false
+        },
+        {
+          "text": "What currencies can I have?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Are you able to make exchanges to EUR?",
+          "target": "fiat_currency_support",
+          "prediction": "exchange_via_app",
+          "exact": false
+        },
+        {
+          "text": "Is my fiat currency supported for both hold and exchange?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Is there a disposable virtual card?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get a disposable virtual card as well?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "Can you provide me a disposable virtual card?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What do the disposable cards do?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What are the disposable cards for?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "When do I set up my card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "How do I set my physical card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "What's my pin number?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "Tell me about the card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "I have my card, when whill my PIN be available?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "If I want to be able to give my daughter a card for my account, would I be allowed to get one for her?",
+          "target": "getting_spare_card",
+          "prediction": "age_limit",
+          "exact": false
+        },
+        {
+          "text": "How much is it to buy another card? I was hoping to buy another one.",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "How much does it cost for additional cards?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "Is there a fee for sending out more cards?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "Do I have to pay for a second card?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "How long will it take to receive a virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What do I have to do to get my virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "virtual_card_not_working",
+          "exact": false
+        },
+        {
+          "text": "I heard you have virtual cards. How do I get one?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get my virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "I haven't received my virtual card.",
+          "target": "getting_virtual_card",
+          "prediction": "virtual_card_not_working",
+          "exact": false
+        },
+        {
+          "text": "My bag got stolen with all my cards. Can you please cancel my card and send a new one?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "What's the phone number to freeze a card?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "I think my card is stolen!",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "I left my card at a restaurant and now its missing.",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "phone is gone",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "I lost my phone. What do I need to do?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "Someone mugged my and stole everything.  I can't use the app.  What should I do?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "What do I do if my smart phone was stolen?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "Is it possible to access my phone from the hotel/",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "How do I go about ordering a card?",
+          "target": "order_physical_card",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "Do I get an actual card?",
+          "target": "order_physical_card",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "I would like a physical card",
+          "target": "order_physical_card",
+          "prediction": "order_physical_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get my card?",
+          "target": "order_physical_card",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "Can I have a tangible form of my virtual card.",
+          "target": "order_physical_card",
+          "prediction": "getting_virtual_card",
+          "exact": false
+        },
+        {
+          "text": "I don't know the code for the app.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "I can't log in with this passocde",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I have forgotten my passcode?",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "The app passcode has completely slipped my mind.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "I can't enter my passcode.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "Why haven't I gotten my payment yet?",
+          "target": "pending_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Why is the purchase I made this morning still pending?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "What is the pending payment on my card about?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I initiated a payment a while ago and it is still showing as \"pending\", how long will it take to clear?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "Why aren't my payment funds available to me?",
+          "target": "pending_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "I have the cash already, my account still shows up as pending.  How can my account be still pending?",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "I tried to get some with-drawls but the machine didn't work. The transaction still seems in progress.Seems like  something is wrong,I don't want to be charged for Transaction i did not make.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Can you explain to me why a cash withdrawal shows up as pending?",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "My last ATM request did not go through due to a declined card. Please cancel the request on my account.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "I am not seeing recent cash withdrawal on my account.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "My top up says it is still pending",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "What is taking so long with my top up?",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "Hi, I tried topping up for the first time today (I'm a new customer), and the transaction has shown as pending for the last half an hour. Can you fix it?",
+          "target": "pending_top_up",
+          "prediction": "pending_card_payment",
+          "exact": false
+        },
+        {
+          "text": "I can't find the money I just added to my account.",
+          "target": "pending_top_up",
+          "prediction": "top_up_reverted",
+          "exact": false
+        },
+        {
+          "text": "How long do I need to wait til my top up isn't pending?",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "How long is a transfer in the pending status?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "How long until transfers complete?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "How long do I have to wait for the transfer to be finalized?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "I have a trasnger that is pending and wondered about it.",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "It seems like I have been waiting forever for this international transfer. Why is it taking so long? C'mon, it's 2018, things happen at a click of a button. All of the account information is correct, so how long will this take?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "When I was drunk I got my card stuck in your machine because i mis-typed my PIN. What do I need to do to get it restored?",
+          "target": "pin_blocked",
+          "prediction": "card_swallowed",
+          "exact": false
+        },
+        {
+          "text": "Can I unblock my pin using the app?",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I have exceeded all my PIN tries?",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I entered in the wrong PIN.  Please help me unlock my account.",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I cannot try my PIN anymore.",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I have obtained the salary in GBP, will it need to be configured?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "My salary is in GBP. Do I need to configure this somewhere?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "I am paid by my employer in GBP; do I need to do anything in the app to indicate this?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "How does one send me money?",
+          "target": "receiving_money",
+          "prediction": "transfer_into_account",
+          "exact": false
+        },
+        {
+          "text": "i want to get my salary deposited as pesos?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "I need to cancel a purchase?",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "What is the refund procedure?",
+          "target": "request_refund",
+          "prediction": "Refund_not_showing_up",
+          "exact": false
+        },
+        {
+          "text": "I bought something that I need a refund for.",
+          "target": "request_refund",
+          "prediction": "Refund_not_showing_up",
+          "exact": false
+        },
+        {
+          "text": "I would like to return my purchases",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "I'm cancelling this charge. I still have not received what I bought from these people a while ago.",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "My payment was put back, I think.",
+          "target": "reverted_card_payment?",
+          "prediction": "reverted_card_payment?",
+          "exact": true
+        },
+        {
+          "text": "I used my card to make a payment and wondered why the payment was reverted?",
+          "target": "reverted_card_payment?",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "What happens if a merchant doesn't accept  you payment?",
+          "target": "reverted_card_payment?",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Was my transaction reverted with my card?",
+          "target": "reverted_card_payment?",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "A seller is stating that they haven't received money yet when the money has already deducted from my account.",
+          "target": "reverted_card_payment?",
+          "prediction": "card_payment_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "Can you tell me what cards and currencies you support?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "fiat_currency_support",
+          "exact": false
+        },
+        {
+          "text": "Do you accept all cards and currencies?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "supported_cards_and_currencies",
+          "exact": true
+        },
+        {
+          "text": "Can I top up my card with other cards?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "topping_up_by_card",
+          "exact": false
+        },
+        {
+          "text": "Are cards from the US accepted?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "country_support",
+          "exact": false
+        },
+        {
+          "text": "How do I use American express to top up my account?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "topping_up_by_card",
+          "exact": false
+        },
+        {
+          "text": "Please delete my account immediately.",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I would like to delete my account. I'm not happy with the service you're providing",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I want to end my account",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "i'm not satisfied with the services and no longer want to be a customer",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I want to delete my account.",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "Does this program take SWIFT transfers?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there a top up fee for transfer?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there a charge for getting my money?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Am I going to be charged for topping up by transfer?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Will I be charged any fee for receiving money?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "What are the charges for topping up US card?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "What is the Top up rate charge for using a card in the US?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "should i add money via bank transfer instead",
+          "target": "top_up_by_card_charge",
+          "prediction": "transfer_into_account",
+          "exact": false
+        },
+        {
+          "text": "I want to add money to my international card, so are there any fees charged to do this?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "Will I be charged any fees if I want to add money with an international card?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "I would like to use this cheque to top up.  Can you tell me how to do that?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "Is there an option to top up with a cheque?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "Will I be able to top up by cheque?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "No option to top up with a cheque ?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "can i top up with check?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.",
+          "target": "top_up_failed",
+          "prediction": "card_not_working",
+          "exact": false
+        },
+        {
+          "text": "My top up doesn't work",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "I believe my top up has failed",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Can I tell if my top off didn't work?  It doesn't seem to have.",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Why did the top-up fail?",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Tell me if there is a limit to top-up.",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "Can I top up?",
+          "target": "top_up_limits",
+          "prediction": "top_up_failed",
+          "exact": false
+        },
+        {
+          "text": "Is there a limit for the amount I can top up?",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "How can I information on my limit for top-ups?",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "limits on top ups",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "I topped up but the app declined it",
+          "target": "top_up_reverted",
+          "prediction": "pending_top_up",
+          "exact": false
+        },
+        {
+          "text": "What is the status of my top up?",
+          "target": "top_up_reverted",
+          "prediction": "pending_top_up",
+          "exact": false
+        },
+        {
+          "text": "What should I do?  I topped off but the app reversed  it.",
+          "target": "top_up_reverted",
+          "prediction": "unable_to_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "I wanted to know why a top-up I made has been reverted.",
+          "target": "top_up_reverted",
+          "prediction": "top_up_failed",
+          "exact": false
+        },
+        {
+          "text": "It appears my top-ups have been canceled.",
+          "target": "top_up_reverted",
+          "prediction": "pending_top_up",
+          "exact": false
+        },
+        {
+          "text": "Is it possible to top up by card?",
+          "target": "topping_up_by_card",
+          "prediction": "automatic_top_up",
+          "exact": false
+        },
+        {
+          "text": "Can my account be topped up by my friends?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "Will my friends be able to top up my account?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "How does someone else top up my account",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "How do I top up using my card?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "Who should I talk to or go to resolve a duplicate charge on my statement?",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "I was charged two times for the same thing.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Hi, I was at a restaurant later the week and when I went to look at my account I noticed that I got charged twice. I would like to get my money back from one of those transactions.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "My transaction is showing several times.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Several items I have charged this week are appearing twice.  Please review my statement and remove any duplicate charges.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Is there a fee that comes with transfers?",
+          "target": "transfer_fee_charged",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": false
+        },
+        {
+          "text": "why was i chargged",
+          "target": "transfer_fee_charged",
+          "prediction": "cash_withdrawal_charge",
+          "exact": false
+        },
+        {
+          "text": "Im not sure why Im being charged an extra fee just for purchasing an item from another country? I paid for the item and the shipping why am I getting charged extra?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I was charged a transfer fee, why is that?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "Why is there a fee on my money transfer?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "What steps are taken to transfer money into my account?",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I need to transfer money to my account from another bank",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I would like to move money from one account to another to top off my account. Can you explain how I can do that?",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I need to know the process to transfer money into my account.",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I want to take some funds from my other bank account and add them to this one.",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "When will the transaction be done?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "Why hasn't the transaction I did arrive yet?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": true
+        },
+        {
+          "text": "How come my money hasn't shown up yet?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": false
+        },
+        {
+          "text": "I don't see the transaction I made to a friend on my account.",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": true
+        },
+        {
+          "text": "I'm waiting for my transaction to complete.",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "When will the money from a transfer be made available on my account?",
+          "target": "transfer_timing",
+          "prediction": "transfer_timing",
+          "exact": true
+        },
+        {
+          "text": "It's been a couple days how much longer do I have to wait for my transfer?",
+          "target": "transfer_timing",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "I just did a transfer, but don't see the money in my account. What's up?",
+          "target": "transfer_timing",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "When can I expect money to be transferred to my account?",
+          "target": "transfer_timing",
+          "prediction": "transfer_timing",
+          "exact": true
+        },
+        {
+          "text": "What is the estimated wait time for transfers from the US?",
+          "target": "transfer_timing",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "Why am I unable to verify my id?",
+          "target": "unable_to_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "What am i missing to verify my id?",
+          "target": "unable_to_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "This stupid system is not letting me prove my identity.",
+          "target": "unable_to_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "I will not be able to verify my identity.",
+          "target": "unable_to_verify_identity",
+          "prediction": "verify_my_identity",
+          "exact": false
+        },
+        {
+          "text": "I can't upload my identification.",
+          "target": "unable_to_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "What steps do I need to take for the identity checking process?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "I need to verify my identity. How do I do that?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "How do I fill out the identity check?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "What ID do I need to verify my identity?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "What do I need in regards to identification?",
+          "target": "verify_my_identity",
+          "prediction": "why_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "What is my source of funds?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "Is there a way to lookup where funds came from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "I need to know this, where do my funds come from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "What do I do to verify my source of funds?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me how to tell where my funds come from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "The top-up verification code is not visible.",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "Please tell me how to verify my top up card.",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "why do i have to verify top up?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "What's up with verifying top-ups?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "Why do you ask for top-up verification?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "My disposable virtual card got rejected",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "Can I use my virtual card for recurring monthly payments?",
+          "target": "virtual_card_not_working",
+          "prediction": "getting_virtual_card",
+          "exact": false
+        },
+        {
+          "text": "Is there a reason why my virtual card won't work?",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "What is the reason I got rejected for using my disposable virtual card to pay a subscription to the gym?",
+          "target": "virtual_card_not_working",
+          "prediction": "card_not_working",
+          "exact": false
+        },
+        {
+          "text": "My disposable virtual card isn't working.",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "Can I obtained a Visa Card",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I prefer Visa, can I get that instead?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "Will you guys do Visa or Mastercard?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I prefer using Mastercard, can I substitute?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "Can I have a Visa card?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I keep being asked to verify my identity. Is this normal?",
+          "target": "why_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "I can't do the verification.",
+          "target": "why_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "Why are you asking so many questions about who I am",
+          "target": "why_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "What is identity check?",
+          "target": "why_verify_identity",
+          "prediction": "verify_my_identity",
+          "exact": false
+        },
+        {
+          "text": "I don't want to give you all my identify details.",
+          "target": "why_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "Got only $20 when I tried to withdraw $100.",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "$20 came out instead of $100",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "What do I do if I got the wrong amount at the ATM?",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "I got the incorrect amount of money given to me from my account",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "The ATM didn't give me enough money! I asked for more than it gave. What do I do?",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "declined_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "What is wrong with the exchange rate? This should have been a much higher amount of cash for that to apply.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "how come my withdrawal rate is wrong for my cash withdrawal",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": false
+        },
+        {
+          "text": "After I got my cash, I found out my exchange rate was wrong.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "When I exchanged currencies the value of my money changed.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Can you please check the exchange rate when I was getting cash?",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        }
+      ]
+    },
+    "larger_subset": {
+      "train_examples": 1232,
+      "accuracy": 0.8285714285714286,
+      "correct": 319,
+      "prototype_and_prediction_seconds": 0.007840712999495736,
+      "predictions": [
+        {
+          "text": "Can I check my recent refund in my statement?",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I can't see my refund on my account",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I'm expecting a refund but it's no where to be seen",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "Why isn't a refund showing on my statement?",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "how does my statement get updated so i know when a refund will reflect on my balance",
+          "target": "Refund_not_showing_up",
+          "prediction": "Refund_not_showing_up",
+          "exact": true
+        },
+        {
+          "text": "I want to activate my new card.",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "Is my new card activated?",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "What is the proper way to activate a card?",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "I am having trouble activating my card.",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "I tried activation my card and it didn't employment",
+          "target": "activate_my_card",
+          "prediction": "activate_my_card",
+          "exact": true
+        },
+        {
+          "text": "At what age can my children use your service?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "How old do kids have to be to open an account?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "Can I make an account for my daughter?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "How can I open an account for my children?",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "I have kids and I'm curious at what age could they start to use your service.",
+          "target": "age_limit",
+          "prediction": "age_limit",
+          "exact": true
+        },
+        {
+          "text": "Am I able to use Apple Pay?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Can I use my apple watch to top up?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Can I use my Apple Watch to pay for gas?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Why can't I get my top up to work in Apple Pay?",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "My Google pay top up isn't working. Help.",
+          "target": "apple_pay_or_google_pay",
+          "prediction": "apple_pay_or_google_pay",
+          "exact": true
+        },
+        {
+          "text": "Where can I find a Mastercard ATM?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "I need help from someone in your department with finding my nearest ATM.",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "What kind of ATMs would this card be accepted at?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "Am I limited to what ATM I can use my card?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "Where is the nearest Mastercard ATM?",
+          "target": "atm_support",
+          "prediction": "atm_support",
+          "exact": true
+        },
+        {
+          "text": "where can i located the auto top up function?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "Can I auto-top up?  How do I do it?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "Can it add money automatically while travelling",
+          "target": "automatic_top_up",
+          "prediction": "receiving_money",
+          "exact": false
+        },
+        {
+          "text": "How can I setup automatic top-up?",
+          "target": "automatic_top_up",
+          "prediction": "automatic_top_up",
+          "exact": true
+        },
+        {
+          "text": "What is the limit on Auto top?",
+          "target": "automatic_top_up",
+          "prediction": "top_up_limits",
+          "exact": false
+        },
+        {
+          "text": "After I transferred money the balance remained the same.",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "balance_not_updated_after_bank_transfer",
+          "exact": true
+        },
+        {
+          "text": "My balance doesn't include my latest transfer",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "balance_not_updated_after_bank_transfer",
+          "exact": true
+        },
+        {
+          "text": "Is something wrong with my account, my balance didn't change after I transferred some money",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "balance_not_updated_after_bank_transfer",
+          "exact": true
+        },
+        {
+          "text": "It has been a couple of hours but I do not see my balance updated, can you help?",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": false
+        },
+        {
+          "text": "I had transferred some money but the balance hasn't changed.",
+          "target": "balance_not_updated_after_bank_transfer",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "My balance was not updated with my checque or cash deposit.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "Why did the cash deposit not show up in my account?",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I sent a cheque a few days ago and i noticed that no money has been put on my account. Can you please tell me the situation of my account?",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I deposited a cheque a week ago but have yet to receive the cash.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "I am still currently waiting for the cash that has been deposited into the account this morning.",
+          "target": "balance_not_updated_after_cheque_or_cash_deposit",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": true
+        },
+        {
+          "text": "It's not letting me transfer money to my beneficiery.",
+          "target": "beneficiary_not_allowed",
+          "prediction": "beneficiary_not_allowed",
+          "exact": true
+        },
+        {
+          "text": "Why  am I being told this  transfer will not  go thru",
+          "target": "beneficiary_not_allowed",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "My account transfer was not cleared.",
+          "target": "beneficiary_not_allowed",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "I am trying  to  transfer and  it has been  stopped why is  that",
+          "target": "beneficiary_not_allowed",
+          "prediction": "failed_transfer",
+          "exact": false
+        },
+        {
+          "text": "Why can't I use this beneficiary?",
+          "target": "beneficiary_not_allowed",
+          "prediction": "beneficiary_not_allowed",
+          "exact": true
+        },
+        {
+          "text": "I would like to cancel a transfer",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "Is there a way to undo a transaction?",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "I made a transaction this morning but I need to revert it now.",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "It is extremely important that I cancel the transfer I made yesterday and put the money into a different account.  Is this possible?",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "How can I cancel a transfer I made",
+          "target": "cancel_transfer",
+          "prediction": "cancel_transfer",
+          "exact": true
+        },
+        {
+          "text": "My card is expiring soon.",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "I'm in China and need a new card. Please help.",
+          "target": "card_about_to_expire",
+          "prediction": "order_physical_card",
+          "exact": false
+        },
+        {
+          "text": "My card is about to expire.  How do I order another?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "My card is about to expired what will happen?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "Will I be sent a new card before mine expires?",
+          "target": "card_about_to_expire",
+          "prediction": "card_about_to_expire",
+          "exact": true
+        },
+        {
+          "text": "You accepts my card?",
+          "target": "card_acceptance",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "Can I use my card for online payments?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "where is card accepted",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "Where is this card accepted?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "Which establishments will accept my card?",
+          "target": "card_acceptance",
+          "prediction": "card_acceptance",
+          "exact": true
+        },
+        {
+          "text": "My card hasn't arrived in the mail yet. I ordered it two weeks ago. What can I do?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "I need to find out where the card is that I ordered.",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me if I can track the card you sent me?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "How do I track the card you sent me?",
+          "target": "card_arrival",
+          "prediction": "card_arrival",
+          "exact": true
+        },
+        {
+          "text": "Is there a way I can get my card expedited?",
+          "target": "card_arrival",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "i need to expedite my card",
+          "target": "card_delivery_estimate",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "When will it get delivered?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_delivery_estimate",
+          "exact": true
+        },
+        {
+          "text": "How long does it take for cards to be delivered after ordering them?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_delivery_estimate",
+          "exact": true
+        },
+        {
+          "text": "When will I receive my card?",
+          "target": "card_delivery_estimate",
+          "prediction": "card_arrival",
+          "exact": false
+        },
+        {
+          "text": "how long does it take to get my card i am in a rush",
+          "target": "card_delivery_estimate",
+          "prediction": "card_delivery_estimate",
+          "exact": true
+        },
+        {
+          "text": "How do I link one of your card that I already have?",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "I want to reactivate my card, I found it after thinking it was lost.",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "I found my lost card in my jacket pocket this morning so I'd like to reactivate it please.",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "How do I add my new card to the app?",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "How do I reactivate a card I thought I lost?",
+          "target": "card_linking",
+          "prediction": "card_linking",
+          "exact": true
+        },
+        {
+          "text": "HOW LONG THE CARD VALIDITY",
+          "target": "card_not_working",
+          "prediction": "card_about_to_expire",
+          "exact": false
+        },
+        {
+          "text": "When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?",
+          "target": "card_not_working",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Can I use app to reset PIN attempts?",
+          "target": "card_not_working",
+          "prediction": "change_pin",
+          "exact": false
+        },
+        {
+          "text": "Is my card frozen?",
+          "target": "card_not_working",
+          "prediction": "card_not_working",
+          "exact": true
+        },
+        {
+          "text": "I can't seem to be able to use my card",
+          "target": "card_not_working",
+          "prediction": "card_not_working",
+          "exact": true
+        },
+        {
+          "text": "I was spending cash with my card and got a fee.",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "Why did I have to pay an additional amount when using my card to pay?",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I used my card and there was a fee",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I was charged for using my card?",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "Why was I charged a fee for debit or credit card payment?",
+          "target": "card_payment_fee_charged",
+          "prediction": "card_payment_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I'm worried that my card has been compromised because I see a payment that I didn't make.",
+          "target": "card_payment_not_recognised",
+          "prediction": "compromised_card",
+          "exact": false
+        },
+        {
+          "text": "There is a strange payment on my card.",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I have an unusual payment in my statement",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "why do I have an unknown payment?",
+          "target": "card_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I see a transaction on my card that I don't recall making?",
+          "target": "card_payment_not_recognised",
+          "prediction": "compromised_card",
+          "exact": false
+        },
+        {
+          "text": "Why is the exchange rate different on my recent purchase?",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "the exchange rate at which my card payment is at is wrong",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "The exchange rate used on your app is really bad. I'm considering closing my account because of it.",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "I question today's exchange rate for rubles into pounds. I was hoping for a better return.",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Why was the exchange wrong for the item I purchased?",
+          "target": "card_payment_wrong_exchange_rate",
+          "prediction": "card_payment_wrong_exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "The ATM machine ate my card.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "I cannot get my card out of the ATM.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "Please send a new card; the ATM ate mine.",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "Why did the ATM take my card and keep it?",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "The ATM did not give me my card back?",
+          "target": "card_swallowed",
+          "prediction": "card_swallowed",
+          "exact": true
+        },
+        {
+          "text": "I have a strange transaction on my account which appears to pertain to a cash withdrawal I made outside Nandos in Leeds.  What is that for?  Is it fraud?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "I hate this ATM, it charged me an extra fee, Why did it charge?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "Why have I all of a sudden been charged for my ATM withdrawal? I thought the withdrawals were free because this is the first time I've ever had this problem.",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "that fee should not be there, you charged my cash for an unnecessary thing.",
+          "target": "cash_withdrawal_charge",
+          "prediction": "card_payment_fee_charged",
+          "exact": false
+        },
+        {
+          "text": "Why am I being charge a fee when using an ATM?",
+          "target": "cash_withdrawal_charge",
+          "prediction": "cash_withdrawal_charge",
+          "exact": true
+        },
+        {
+          "text": "I need my card frozen cause it was used without my consent to take money out. It was in an odd place.",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "I am seeing in the App a some cash withdrawal that does not belong to me",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "My account shows that I made a cash withdrawal but I cannot remember doing so!",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What do I do when a charge has been made that I did not make?",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "transaction_charged_twice",
+          "exact": false
+        },
+        {
+          "text": "I see in the app some cash was withdrawn, but it's not mine.",
+          "target": "cash_withdrawal_not_recognised",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "Can I change my PIN in Austria?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "I really need to know how to change my pin.",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "Can I get a new pin number at any ATM using my card?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "Your ATM pin can be changed at any VISA or MasterCard ATM with PIN services. Certain countries don't support ATM pin changes.",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "If I am not in the country and I need to change my PIN, how can this be done?",
+          "target": "change_pin",
+          "prediction": "change_pin",
+          "exact": true
+        },
+        {
+          "text": "I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?",
+          "target": "compromised_card",
+          "prediction": "getting_spare_card",
+          "exact": false
+        },
+        {
+          "text": "I think my account has been hacked there are charges on there I don't recognize.",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "What should I do if I think that someone might be using me card?",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "How can I tell if someone else is using my card?",
+          "target": "compromised_card",
+          "prediction": "compromised_card",
+          "exact": true
+        },
+        {
+          "text": "I have some transactions on my account I did not make. Can you cancel my card and prevent further use.",
+          "target": "compromised_card",
+          "prediction": "cancel_transfer",
+          "exact": false
+        },
+        {
+          "text": "How do I troubleshoot when contactless doesn't work?",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "Why wouldn't my contactless work for the metro?",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "My contactless is non-functional.",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "I have a contactless that's broken.",
+          "target": "contactless_not_working",
+          "prediction": "contactless_not_working",
+          "exact": true
+        },
+        {
+          "text": "Any charges applicable for new card?",
+          "target": "contactless_not_working",
+          "prediction": "top_up_by_card_charge",
+          "exact": false
+        },
+        {
+          "text": "What countries can I use the card in?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "I need a new card and I live in the United States.",
+          "target": "country_support",
+          "prediction": "order_physical_card",
+          "exact": false
+        },
+        {
+          "text": "Where are you cards supported?",
+          "target": "country_support",
+          "prediction": "card_acceptance",
+          "exact": false
+        },
+        {
+          "text": "Do you provide cards to people not in the UK?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "I am in the EU. Can I get one of your cards?",
+          "target": "country_support",
+          "prediction": "country_support",
+          "exact": true
+        },
+        {
+          "text": "Why is it saying my card payment is declined when I made it?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "Why has my payment been declined? I paid by card.",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I made a card payment but it didn't work. Why not?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I was out today looking forward to paying with my new card, turns out the payment kept getting declined. This is really sad, what's going on?",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "My card payment has failed.",
+          "target": "declined_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": true
+        },
+        {
+          "text": "The ATM keeps declining my Transaction . I tried two different ATMs already Would you please check if everything is okay with my account?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Is there something wrong with my ATM Card?  Tried using it earlier and it did not work.",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me why I was declined from getting cash?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": false
+        },
+        {
+          "text": "what is my monthly spending limit because i was refused my money at an atm",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Why are my withdrawals suddenly being declined?",
+          "target": "declined_cash_withdrawal",
+          "prediction": "declined_transfer",
+          "exact": false
+        },
+        {
+          "text": "I got declined when attempting a transfer",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?",
+          "target": "declined_transfer",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "Tell me why my transfer was declined.",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I have a transfer that was declined.",
+          "target": "declined_transfer",
+          "prediction": "declined_transfer",
+          "exact": true
+        },
+        {
+          "text": "I am unable to transfer money. I believe it is not working because it states it was declined.",
+          "target": "declined_transfer",
+          "prediction": "beneficiary_not_allowed",
+          "exact": false
+        },
+        {
+          "text": "There was a direct debit I don't recognize.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "There is a potentially fraudulent direct debit on my account.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I saw money was taken out of my account by a seller a while back. I do not recognize the seller, but I'm pretty certain I didn't make that payment. Can you track who the seller is?",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "card_payment_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "In my app, a direct debit payment that I didn't do shows up.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "I think I was charged by mistake on my debit statement.",
+          "target": "direct_debit_payment_not_recognised",
+          "prediction": "direct_debit_payment_not_recognised",
+          "exact": true
+        },
+        {
+          "text": "What is the max amount of disposable cards I'm allowed.",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "What is the limits on the number of disposable cards I can have?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "On my disposable card, is there a transaction limit?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "Do the disposable cards have any restrictions?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "Can I get a disposable card?  How many can I have?  How often can I use them?",
+          "target": "disposable_card_limits",
+          "prediction": "disposable_card_limits",
+          "exact": true
+        },
+        {
+          "text": "went somewhere else, need to change details",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "My details need to be changed, how can I do so?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "where can I change my address?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "I am here to change my adress.",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "is there a way to change name?",
+          "target": "edit_personal_details",
+          "prediction": "edit_personal_details",
+          "exact": true
+        },
+        {
+          "text": "When exchanging currencies, is there an extra fee?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "how much do I have to pay for exchange of currency?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "What's the cost for exchanges?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "Can I have a discount if I exchange currency often?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there any type of fee for currency exchange?",
+          "target": "exchange_charge",
+          "prediction": "exchange_charge",
+          "exact": true
+        },
+        {
+          "text": "What is the foreign exchange rate you will apply?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Does the exchange rate change?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "How are exchange rates determined?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "How will I know what the exchange rate is?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me your exchange rates?",
+          "target": "exchange_rate",
+          "prediction": "exchange_rate",
+          "exact": true
+        },
+        {
+          "text": "Is it possible to exchange currencies on the app?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How do I use the app to exchange currencies?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How do I change my AUD into GBP?",
+          "target": "exchange_via_app",
+          "prediction": "change_pin",
+          "exact": false
+        },
+        {
+          "text": "Will you tell me how to exchange USD for GBP in the app?",
+          "target": "exchange_via_app",
+          "prediction": "exchange_via_app",
+          "exact": true
+        },
+        {
+          "text": "How to I switch my money for the money used in another country?",
+          "target": "exchange_via_app",
+          "prediction": "receiving_money",
+          "exact": false
+        },
+        {
+          "text": "I see an extra $1\u00a0 charge on my statement, why is this?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "How come I was charged a transaction of $1?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "Why is there an extra charge of 1 dollar on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "Why do I see an extra \u20ac1 charge on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "I need to know what these extra charges are on my statement?",
+          "target": "extra_charge_on_statement",
+          "prediction": "extra_charge_on_statement",
+          "exact": true
+        },
+        {
+          "text": "Why wouldn't a transfer go through?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "What stopped my transfer, from being accepted?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "Why can't I complete the transfer?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "Can you please assist me in completing a transfer? I'm trying and I keep getting an error. I'm trying to purchase a flat and pay the initial mortgage payment. All I keep getting is an error. Can you find out what's happening here?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "My transfer failed to process correctly. Is there a reason this would happen?",
+          "target": "failed_transfer",
+          "prediction": "failed_transfer",
+          "exact": true
+        },
+        {
+          "text": "How do I go forth on holding money in multiple currencies?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Can I exchange my money for EUR?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "What currencies can I have?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Are you able to make exchanges to EUR?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Is my fiat currency supported for both hold and exchange?",
+          "target": "fiat_currency_support",
+          "prediction": "fiat_currency_support",
+          "exact": true
+        },
+        {
+          "text": "Is there a disposable virtual card?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get a disposable virtual card as well?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "Can you provide me a disposable virtual card?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What do the disposable cards do?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What are the disposable cards for?",
+          "target": "get_disposable_virtual_card",
+          "prediction": "get_disposable_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "When do I set up my card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "How do I set my physical card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "What's my pin number?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "Tell me about the card PIN?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "I have my card, when whill my PIN be available?",
+          "target": "get_physical_card",
+          "prediction": "get_physical_card",
+          "exact": true
+        },
+        {
+          "text": "If I want to be able to give my daughter a card for my account, would I be allowed to get one for her?",
+          "target": "getting_spare_card",
+          "prediction": "age_limit",
+          "exact": false
+        },
+        {
+          "text": "How much is it to buy another card? I was hoping to buy another one.",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "How much does it cost for additional cards?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "Is there a fee for sending out more cards?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "Do I have to pay for a second card?",
+          "target": "getting_spare_card",
+          "prediction": "getting_spare_card",
+          "exact": true
+        },
+        {
+          "text": "How long will it take to receive a virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "What do I have to do to get my virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "I heard you have virtual cards. How do I get one?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get my virtual card?",
+          "target": "getting_virtual_card",
+          "prediction": "getting_virtual_card",
+          "exact": true
+        },
+        {
+          "text": "I haven't received my virtual card.",
+          "target": "getting_virtual_card",
+          "prediction": "virtual_card_not_working",
+          "exact": false
+        },
+        {
+          "text": "My bag got stolen with all my cards. Can you please cancel my card and send a new one?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "What's the phone number to freeze a card?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "I think my card is stolen!",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "I left my card at a restaurant and now its missing.",
+          "target": "lost_or_stolen_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": true
+        },
+        {
+          "text": "phone is gone",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "I lost my phone. What do I need to do?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "Someone mugged my and stole everything.  I can't use the app.  What should I do?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "What do I do if my smart phone was stolen?",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "Is it possible to access my phone from the hotel/",
+          "target": "lost_or_stolen_phone",
+          "prediction": "lost_or_stolen_phone",
+          "exact": true
+        },
+        {
+          "text": "How do I go about ordering a card?",
+          "target": "order_physical_card",
+          "prediction": "order_physical_card",
+          "exact": true
+        },
+        {
+          "text": "Do I get an actual card?",
+          "target": "order_physical_card",
+          "prediction": "order_physical_card",
+          "exact": true
+        },
+        {
+          "text": "I would like a physical card",
+          "target": "order_physical_card",
+          "prediction": "order_physical_card",
+          "exact": true
+        },
+        {
+          "text": "How do I get my card?",
+          "target": "order_physical_card",
+          "prediction": "lost_or_stolen_card",
+          "exact": false
+        },
+        {
+          "text": "Can I have a tangible form of my virtual card.",
+          "target": "order_physical_card",
+          "prediction": "getting_virtual_card",
+          "exact": false
+        },
+        {
+          "text": "I don't know the code for the app.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "I can't log in with this passocde",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I have forgotten my passcode?",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "The app passcode has completely slipped my mind.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "I can't enter my passcode.",
+          "target": "passcode_forgotten",
+          "prediction": "passcode_forgotten",
+          "exact": true
+        },
+        {
+          "text": "Why haven't I gotten my payment yet?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "Why is the purchase I made this morning still pending?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "What is the pending payment on my card about?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "I initiated a payment a while ago and it is still showing as \"pending\", how long will it take to clear?",
+          "target": "pending_card_payment",
+          "prediction": "pending_card_payment",
+          "exact": true
+        },
+        {
+          "text": "Why aren't my payment funds available to me?",
+          "target": "pending_card_payment",
+          "prediction": "declined_card_payment",
+          "exact": false
+        },
+        {
+          "text": "I have the cash already, my account still shows up as pending.  How can my account be still pending?",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "I tried to get some with-drawls but the machine didn't work. The transaction still seems in progress.Seems like  something is wrong,I don't want to be charged for Transaction i did not make.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "Can you explain to me why a cash withdrawal shows up as pending?",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "My last ATM request did not go through due to a declined card. Please cancel the request on my account.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "declined_cash_withdrawal",
+          "exact": false
+        },
+        {
+          "text": "I am not seeing recent cash withdrawal on my account.",
+          "target": "pending_cash_withdrawal",
+          "prediction": "pending_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "My top up says it is still pending",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "What is taking so long with my top up?",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "Hi, I tried topping up for the first time today (I'm a new customer), and the transaction has shown as pending for the last half an hour. Can you fix it?",
+          "target": "pending_top_up",
+          "prediction": "pending_card_payment",
+          "exact": false
+        },
+        {
+          "text": "I can't find the money I just added to my account.",
+          "target": "pending_top_up",
+          "prediction": "cash_withdrawal_not_recognised",
+          "exact": false
+        },
+        {
+          "text": "How long do I need to wait til my top up isn't pending?",
+          "target": "pending_top_up",
+          "prediction": "pending_top_up",
+          "exact": true
+        },
+        {
+          "text": "How long is a transfer in the pending status?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "How long until transfers complete?",
+          "target": "pending_transfer",
+          "prediction": "transfer_timing",
+          "exact": false
+        },
+        {
+          "text": "How long do I have to wait for the transfer to be finalized?",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "I have a trasnger that is pending and wondered about it.",
+          "target": "pending_transfer",
+          "prediction": "pending_transfer",
+          "exact": true
+        },
+        {
+          "text": "It seems like I have been waiting forever for this international transfer. Why is it taking so long? C'mon, it's 2018, things happen at a click of a button. All of the account information is correct, so how long will this take?",
+          "target": "pending_transfer",
+          "prediction": "transfer_timing",
+          "exact": false
+        },
+        {
+          "text": "When I was drunk I got my card stuck in your machine because i mis-typed my PIN. What do I need to do to get it restored?",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "Can I unblock my pin using the app?",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I have exceeded all my PIN tries?",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I entered in the wrong PIN.  Please help me unlock my account.",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I cannot try my PIN anymore.",
+          "target": "pin_blocked",
+          "prediction": "pin_blocked",
+          "exact": true
+        },
+        {
+          "text": "I have obtained the salary in GBP, will it need to be configured?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "My salary is in GBP. Do I need to configure this somewhere?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "I am paid by my employer in GBP; do I need to do anything in the app to indicate this?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "How does one send me money?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "i want to get my salary deposited as pesos?",
+          "target": "receiving_money",
+          "prediction": "receiving_money",
+          "exact": true
+        },
+        {
+          "text": "I need to cancel a purchase?",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "What is the refund procedure?",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "I bought something that I need a refund for.",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "I would like to return my purchases",
+          "target": "request_refund",
+          "prediction": "request_refund",
+          "exact": true
+        },
+        {
+          "text": "I'm cancelling this charge. I still have not received what I bought from these people a while ago.",
+          "target": "request_refund",
+          "prediction": "reverted_card_payment?",
+          "exact": false
+        },
+        {
+          "text": "My payment was put back, I think.",
+          "target": "reverted_card_payment?",
+          "prediction": "reverted_card_payment?",
+          "exact": true
+        },
+        {
+          "text": "I used my card to make a payment and wondered why the payment was reverted?",
+          "target": "reverted_card_payment?",
+          "prediction": "reverted_card_payment?",
+          "exact": true
+        },
+        {
+          "text": "What happens if a merchant doesn't accept  you payment?",
+          "target": "reverted_card_payment?",
+          "prediction": "reverted_card_payment?",
+          "exact": true
+        },
+        {
+          "text": "Was my transaction reverted with my card?",
+          "target": "reverted_card_payment?",
+          "prediction": "reverted_card_payment?",
+          "exact": true
+        },
+        {
+          "text": "A seller is stating that they haven't received money yet when the money has already deducted from my account.",
+          "target": "reverted_card_payment?",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "Can you tell me what cards and currencies you support?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "fiat_currency_support",
+          "exact": false
+        },
+        {
+          "text": "Do you accept all cards and currencies?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "supported_cards_and_currencies",
+          "exact": true
+        },
+        {
+          "text": "Can I top up my card with other cards?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "topping_up_by_card",
+          "exact": false
+        },
+        {
+          "text": "Are cards from the US accepted?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "country_support",
+          "exact": false
+        },
+        {
+          "text": "How do I use American express to top up my account?",
+          "target": "supported_cards_and_currencies",
+          "prediction": "topping_up_by_card",
+          "exact": false
+        },
+        {
+          "text": "Please delete my account immediately.",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I would like to delete my account. I'm not happy with the service you're providing",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I want to end my account",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "i'm not satisfied with the services and no longer want to be a customer",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "I want to delete my account.",
+          "target": "terminate_account",
+          "prediction": "terminate_account",
+          "exact": true
+        },
+        {
+          "text": "Does this program take SWIFT transfers?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there a top up fee for transfer?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Is there a charge for getting my money?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "card_payment_fee_charged",
+          "exact": false
+        },
+        {
+          "text": "Am I going to be charged for topping up by transfer?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": true
+        },
+        {
+          "text": "Will I be charged any fee for receiving money?",
+          "target": "top_up_by_bank_transfer_charge",
+          "prediction": "transfer_fee_charged",
+          "exact": false
+        },
+        {
+          "text": "What are the charges for topping up US card?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "What is the Top up rate charge for using a card in the US?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "should i add money via bank transfer instead",
+          "target": "top_up_by_card_charge",
+          "prediction": "transfer_into_account",
+          "exact": false
+        },
+        {
+          "text": "I want to add money to my international card, so are there any fees charged to do this?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "Will I be charged any fees if I want to add money with an international card?",
+          "target": "top_up_by_card_charge",
+          "prediction": "top_up_by_card_charge",
+          "exact": true
+        },
+        {
+          "text": "I would like to use this cheque to top up.  Can you tell me how to do that?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "Is there an option to top up with a cheque?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "Will I be able to top up by cheque?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "No option to top up with a cheque ?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "can i top up with check?",
+          "target": "top_up_by_cash_or_cheque",
+          "prediction": "top_up_by_cash_or_cheque",
+          "exact": true
+        },
+        {
+          "text": "I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "My top up doesn't work",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "I believe my top up has failed",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Can I tell if my top off didn't work?  It doesn't seem to have.",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Why did the top-up fail?",
+          "target": "top_up_failed",
+          "prediction": "top_up_failed",
+          "exact": true
+        },
+        {
+          "text": "Tell me if there is a limit to top-up.",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "Can I top up?",
+          "target": "top_up_limits",
+          "prediction": "top_up_failed",
+          "exact": false
+        },
+        {
+          "text": "Is there a limit for the amount I can top up?",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "How can I information on my limit for top-ups?",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "limits on top ups",
+          "target": "top_up_limits",
+          "prediction": "top_up_limits",
+          "exact": true
+        },
+        {
+          "text": "I topped up but the app declined it",
+          "target": "top_up_reverted",
+          "prediction": "top_up_reverted",
+          "exact": true
+        },
+        {
+          "text": "What is the status of my top up?",
+          "target": "top_up_reverted",
+          "prediction": "pending_top_up",
+          "exact": false
+        },
+        {
+          "text": "What should I do?  I topped off but the app reversed  it.",
+          "target": "top_up_reverted",
+          "prediction": "top_up_reverted",
+          "exact": true
+        },
+        {
+          "text": "I wanted to know why a top-up I made has been reverted.",
+          "target": "top_up_reverted",
+          "prediction": "top_up_reverted",
+          "exact": true
+        },
+        {
+          "text": "It appears my top-ups have been canceled.",
+          "target": "top_up_reverted",
+          "prediction": "top_up_reverted",
+          "exact": true
+        },
+        {
+          "text": "Is it possible to top up by card?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "Can my account be topped up by my friends?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "Will my friends be able to top up my account?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "How does someone else top up my account",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "How do I top up using my card?",
+          "target": "topping_up_by_card",
+          "prediction": "topping_up_by_card",
+          "exact": true
+        },
+        {
+          "text": "Who should I talk to or go to resolve a duplicate charge on my statement?",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "I was charged two times for the same thing.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Hi, I was at a restaurant later the week and when I went to look at my account I noticed that I got charged twice. I would like to get my money back from one of those transactions.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "My transaction is showing several times.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Several items I have charged this week are appearing twice.  Please review my statement and remove any duplicate charges.",
+          "target": "transaction_charged_twice",
+          "prediction": "transaction_charged_twice",
+          "exact": true
+        },
+        {
+          "text": "Is there a fee that comes with transfers?",
+          "target": "transfer_fee_charged",
+          "prediction": "top_up_by_bank_transfer_charge",
+          "exact": false
+        },
+        {
+          "text": "why was i chargged",
+          "target": "transfer_fee_charged",
+          "prediction": "extra_charge_on_statement",
+          "exact": false
+        },
+        {
+          "text": "Im not sure why Im being charged an extra fee just for purchasing an item from another country? I paid for the item and the shipping why am I getting charged extra?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "I was charged a transfer fee, why is that?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "Why is there a fee on my money transfer?",
+          "target": "transfer_fee_charged",
+          "prediction": "transfer_fee_charged",
+          "exact": true
+        },
+        {
+          "text": "What steps are taken to transfer money into my account?",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I need to transfer money to my account from another bank",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I would like to move money from one account to another to top off my account. Can you explain how I can do that?",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I need to know the process to transfer money into my account.",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "I want to take some funds from my other bank account and add them to this one.",
+          "target": "transfer_into_account",
+          "prediction": "transfer_into_account",
+          "exact": true
+        },
+        {
+          "text": "When will the transaction be done?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "transfer_timing",
+          "exact": false
+        },
+        {
+          "text": "Why hasn't the transaction I did arrive yet?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": true
+        },
+        {
+          "text": "How come my money hasn't shown up yet?",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+          "exact": false
+        },
+        {
+          "text": "I don't see the transaction I made to a friend on my account.",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": true
+        },
+        {
+          "text": "I'm waiting for my transaction to complete.",
+          "target": "transfer_not_received_by_recipient",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "When will the money from a transfer be made available on my account?",
+          "target": "transfer_timing",
+          "prediction": "transfer_timing",
+          "exact": true
+        },
+        {
+          "text": "It's been a couple days how much longer do I have to wait for my transfer?",
+          "target": "transfer_timing",
+          "prediction": "pending_transfer",
+          "exact": false
+        },
+        {
+          "text": "I just did a transfer, but don't see the money in my account. What's up?",
+          "target": "transfer_timing",
+          "prediction": "transfer_not_received_by_recipient",
+          "exact": false
+        },
+        {
+          "text": "When can I expect money to be transferred to my account?",
+          "target": "transfer_timing",
+          "prediction": "transfer_timing",
+          "exact": true
+        },
+        {
+          "text": "What is the estimated wait time for transfers from the US?",
+          "target": "transfer_timing",
+          "prediction": "transfer_timing",
+          "exact": true
+        },
+        {
+          "text": "Why am I unable to verify my id?",
+          "target": "unable_to_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "What am i missing to verify my id?",
+          "target": "unable_to_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "This stupid system is not letting me prove my identity.",
+          "target": "unable_to_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "I will not be able to verify my identity.",
+          "target": "unable_to_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "I can't upload my identification.",
+          "target": "unable_to_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "What steps do I need to take for the identity checking process?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "I need to verify my identity. How do I do that?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "How do I fill out the identity check?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "What ID do I need to verify my identity?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "What do I need in regards to identification?",
+          "target": "verify_my_identity",
+          "prediction": "verify_my_identity",
+          "exact": true
+        },
+        {
+          "text": "What is my source of funds?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "Is there a way to lookup where funds came from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "I need to know this, where do my funds come from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "What do I do to verify my source of funds?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "Can you tell me how to tell where my funds come from?",
+          "target": "verify_source_of_funds",
+          "prediction": "verify_source_of_funds",
+          "exact": true
+        },
+        {
+          "text": "The top-up verification code is not visible.",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "Please tell me how to verify my top up card.",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "why do i have to verify top up?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "What's up with verifying top-ups?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "Why do you ask for top-up verification?",
+          "target": "verify_top_up",
+          "prediction": "verify_top_up",
+          "exact": true
+        },
+        {
+          "text": "My disposable virtual card got rejected",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "Can I use my virtual card for recurring monthly payments?",
+          "target": "virtual_card_not_working",
+          "prediction": "getting_virtual_card",
+          "exact": false
+        },
+        {
+          "text": "Is there a reason why my virtual card won't work?",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "What is the reason I got rejected for using my disposable virtual card to pay a subscription to the gym?",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "My disposable virtual card isn't working.",
+          "target": "virtual_card_not_working",
+          "prediction": "virtual_card_not_working",
+          "exact": true
+        },
+        {
+          "text": "Can I obtained a Visa Card",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I prefer Visa, can I get that instead?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "Will you guys do Visa or Mastercard?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I prefer using Mastercard, can I substitute?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "Can I have a Visa card?",
+          "target": "visa_or_mastercard",
+          "prediction": "visa_or_mastercard",
+          "exact": true
+        },
+        {
+          "text": "I keep being asked to verify my identity. Is this normal?",
+          "target": "why_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "I can't do the verification.",
+          "target": "why_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "Why are you asking so many questions about who I am",
+          "target": "why_verify_identity",
+          "prediction": "why_verify_identity",
+          "exact": true
+        },
+        {
+          "text": "What is identity check?",
+          "target": "why_verify_identity",
+          "prediction": "verify_my_identity",
+          "exact": false
+        },
+        {
+          "text": "I don't want to give you all my identify details.",
+          "target": "why_verify_identity",
+          "prediction": "unable_to_verify_identity",
+          "exact": false
+        },
+        {
+          "text": "Got only $20 when I tried to withdraw $100.",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "$20 came out instead of $100",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "What do I do if I got the wrong amount at the ATM?",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "I got the incorrect amount of money given to me from my account",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "The ATM didn't give me enough money! I asked for more than it gave. What do I do?",
+          "target": "wrong_amount_of_cash_received",
+          "prediction": "wrong_amount_of_cash_received",
+          "exact": true
+        },
+        {
+          "text": "What is wrong with the exchange rate? This should have been a much higher amount of cash for that to apply.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "how come my withdrawal rate is wrong for my cash withdrawal",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "After I got my cash, I found out my exchange rate was wrong.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "When I exchanged currencies the value of my money changed.",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        },
+        {
+          "text": "Can you please check the exchange rate when I was getting cash?",
+          "target": "wrong_exchange_rate_for_cash_withdrawal",
+          "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+          "exact": true
+        }
+      ]
+    }
+  }
+}

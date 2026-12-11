@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this engineering artifact, cite the project and the original BANKING77 dataset."
+type: software
+title: "LLM Budget Lab: Reproducible Small-Model Adaptation and Evaluation"
+version: 1.0.0
+authors:
+  - name: "LLM Budget Lab contributors"
+license: MIT
+abstract: "An exploratory LoRA engineering study with controlled subset selection, stateful continuation, strong CPU controls and auditable stop decisions."

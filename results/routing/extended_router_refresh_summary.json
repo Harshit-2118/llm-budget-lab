@@ -1,0 +1,165 @@
+{
+  "status": "adaptive retrospective replay; no novelty or population significance claim",
+  "n_repeats": 20,
+  "n_rows": 1098,
+  "unique_development": 385,
+  "unique_probe": 2246,
+  "new_llm_calls": 0,
+  "gpu_used": false,
+  "aggregate": [
+    {
+      "policy": "frozen_epoch1_router",
+      "budget": 0,
+      "conditions": 6,
+      "mean_gain_over_minilm_pp": 0.09379509379509043,
+      "mean_route_fraction": 0.013208667260314633,
+      "percentiles_over_reused_conditions": [
+        -0.08658008658009031,
+        0.10822510822510178,
+        0.2597402597402598
+      ]
+    },
+    {
+      "policy": "full_epoch4_refit",
+      "budget": 385,
+      "conditions": 6,
+      "mean_gain_over_minilm_pp": -0.602453102453108,
+      "mean_route_fraction": 0.11642920747996438,
+      "percentiles_over_reused_conditions": [
+        -1.1147186147186239,
+        -0.43290043290044045,
+        -0.2597402597402598
+      ]
+    },
+    {
+      "policy": "full_delta_refit",
+      "budget": 385,
+      "conditions": 6,
+      "mean_gain_over_minilm_pp": -0.602453102453108,
+      "mean_route_fraction": 0.11642920747996438,
+      "percentiles_over_reused_conditions": [
+        -1.1147186147186239,
+        -0.43290043290044045,
+        -0.2597402597402598
+      ]
+    },
+    {
+      "policy": "uniform",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -2.1868225759203246,
+      "mean_route_fraction": 0.2440041555357673,
+      "percentiles_over_reused_conditions": [
+        -5.860788334472555,
+        -1.4393939393939459,
+        0.09090909090908299
+      ]
+    },
+    {
+      "policy": "uniform",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -2.174550282632994,
+      "mean_route_fraction": 0.25537622439893143,
+      "percentiles_over_reused_conditions": [
+        -4.9061289587605375,
+        -1.538505354294828,
+        -0.11130097972202654
+      ]
+    },
+    {
+      "policy": "uniform",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -1.586919137671022,
+      "mean_route_fraction": 0.20958741466310477,
+      "percentiles_over_reused_conditions": [
+        -3.550467076782875,
+        -1.277056277056282,
+        -0.08225108225107543
+      ]
+    },
+    {
+      "policy": "boundary",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -0.09018759018759222,
+      "mean_route_fraction": 0.029979222321163554,
+      "percentiles_over_reused_conditions": [
+        -1.1471861471861633,
+        0.043290043290045155,
+        0.303030303030305
+      ]
+    },
+    {
+      "policy": "boundary",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -0.10461760461760912,
+      "mean_route_fraction": 0.027827248441674092,
+      "percentiles_over_reused_conditions": [
+        -0.9740259740259827,
+        0.043290043290045155,
+        0.21645021645020357
+      ]
+    },
+    {
+      "policy": "boundary",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": 0.08297258297258099,
+      "mean_route_fraction": 0.024413772632828734,
+      "percentiles_over_reused_conditions": [
+        -0.3679653679653727,
+        0.12987012987012436,
+        0.3896103896103842
+      ]
+    },
+    {
+      "policy": "cheap_disagreement",
+      "budget": 16,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -1.328680196161404,
+      "mean_route_fraction": 0.1730520926090828,
+      "percentiles_over_reused_conditions": [
+        -4.276600592390069,
+        -0.28138528138528796,
+        0.2597402597402598
+      ]
+    },
+    {
+      "policy": "cheap_disagreement",
+      "budget": 32,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -0.945754537859805,
+      "mean_route_fraction": 0.144497625408133,
+      "percentiles_over_reused_conditions": [
+        -2.7841193893825475,
+        -0.6709956709956666,
+        0.303030303030305
+      ]
+    },
+    {
+      "policy": "cheap_disagreement",
+      "budget": 64,
+      "conditions": 120,
+      "mean_gain_over_minilm_pp": -0.765189488873704,
+      "mean_route_fraction": 0.13573760759869397,
+      "percentiles_over_reused_conditions": [
+        -1.9935064935065017,
+        -0.627705627705627,
+        0.2597402597402598
+      ]
+    }
+  ],
+  "seconds": 6.523311802000023,
+  "limitations": [
+    "Refresh outputs were previously collected; budgets simulate future inference expenses, not newly measured costs.",
+    "20 refresh seeds are not 20 new datasets or independent task replications.",
+    "This follow-up was chosen after static-gate exploration; all probe findings are exploratory.",
+    "No new epoch-4 labels outside selected development indices enter each correction fit.",
+    "Three simple query policies and ridge corrections are baselines, not inventions.",
+    "No threshold tuning on probe; fixed positive-gain rule.",
+    "Sparse features omit MiniLM confidence; negative results do not rule out richer routers."
+  ]
+}
