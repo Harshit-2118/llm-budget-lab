@@ -8,7 +8,7 @@ V1 is a finished engineering study. V2 should not mean another accuracy sweep wi
 | 1 | Versioned data restoration and source-group splits | Protect against semantic/source overlap beyond text deduplication | Auditable grouping rules and a reserved evaluation protocol |
 | 1 | Strong cheap-only baselines with fair tuning budgets | Avoid engineering an LLM improvement over an unnecessarily weak control | Equal selection/tuning access and independently evaluated alternatives |
 | 2 | Compact reusable score cache and batch evaluator | Reduce repeated evaluation cost | Correctness replay plus measured wall time and memory, including setup |
-| 2 | A minimal inference demo with out-of-scope examples | Makes behavior inspectable beyond static tables | Explicit abstention protocol, unseen queries and failure documentation |
+| 2 | Evaluate abstention for the [CPU demo](CPU_DEMO.md) on out-of-scope examples | Makes behavior inspectable beyond static tables | Explicit abstention protocol, unseen queries and failure documentation |
 | 2 | Broader tasks and model families | Check whether findings survive beyond BANKING77 | Predefined tasks, multiple independent subsets and total-budget accounting |
 | Research gate | A distinct residual-training or selection rule | Could target errors a strong cheap model cannot solve | A method-level difference from existing work, strong baselines and independent confirmation |
 

@@ -4,7 +4,7 @@ Suggested title: **LLM Budget Lab — Reproducible LoRA Fine-Tuning and Evaluati
 
 Use two or three bullets that reflect work you can explain:
 
-- Built an AI-assisted PyTorch/PEFT experimentation pipeline for Qwen2.5-0.5B intent classification; evaluated 18 T4 LoRA fits and six stateful continuations with pinned model revisions and auditable subset manifests.
+- Developed a PyTorch/PEFT experimentation pipeline for Qwen2.5-0.5B intent classification; evaluated 18 T4 LoRA fits and six stateful continuations with pinned model revisions and auditable subset manifests.
 - Improved the fixed block-1 lexical model's probe macro accuracy from 52.22% to 70.88% by continuing training from one to four passes; recorded about 4.05 GiB peak training allocation and reported the added compute cost.
 - Implemented constrained JSON decoding, TF-IDF and frozen MiniLM controls, prediction-level audits and CPU routing diagnostics; packaged a dependency-free replay of 40,428 primary predictions and 108 archived routing policies.
 
@@ -27,4 +27,4 @@ The README gives the result and trade-off. The theory notes explain the method. 
 
 Answer the last question directly: strong controls, small selector effects and unsuccessful gate diagnostics did not establish a distinct research contribution. The project demonstrates disciplined evaluation rather than a paper acceptance.
 
-Do not list skills you cannot explain or imply all work was performed without assistance. Read the AI assistance statement and review the code before linking the project from a CV.
+Review the code before listing this project. Be ready to describe your own role, reproduce one table and explain a failure case from the [CPU demo](CPU_DEMO.md).

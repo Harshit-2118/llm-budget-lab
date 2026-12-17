@@ -27,6 +27,6 @@ Notebook code was preserved while outputs and cloud metadata were removed. The r
 
 ## Research and portfolio limits
 
-The project applies established methods; it does not claim a novel selector, a new calibration theorem or a top-conference contribution. Literature inspection was targeted and AI-assisted. Unresolved primary-paper retrieval and pending independent human verification are explicitly recorded. No publication, acceptance, production deployment, measured financial savings or sole unaided authorship should be implied on a CV.
+The project applies established methods; it does not claim a novel selector, a new calibration theorem or a top-conference contribution. Literature inspection covered selected sources. Unresolved primary-paper retrieval and pending independent human verification are explicitly recorded. No publication, acceptance, production deployment, measured financial savings or sole unaided authorship should be implied on a CV.
 
 This is a bank-query **intent-routing experiment**, not a system for credit, fraud or customer financial decisions. A production application would additionally need out-of-scope handling, security, monitoring, human escalation, drift testing and a service evaluation. Those are future engineering work, not completed features.

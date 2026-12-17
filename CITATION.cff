@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this engineering artifact, cite the project and the original BANKING77 dataset."
 type: software
 title: "LLM Budget Lab: Reproducible Small-Model Adaptation and Evaluation"
-version: 1.0.0
+version: 1.1.0
+repository-code: "https://github.com/Harshit-2118/llm-budget-lab"
 authors:
   - name: "LLM Budget Lab contributors"
 license: MIT

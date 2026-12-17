@@ -1,10 +1,33 @@
 # LLM Budget Lab
 
-**Reproducible small-model adaptation under a limited GPU budget.**
+[![Verify archived evidence](https://github.com/Harshit-2118/llm-budget-lab/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Harshit-2118/llm-budget-lab/actions/workflows/verify.yml)
 
-An end-to-end LLM engineering project: start with character language models, fine-tune a 0.5B instruction model with LoRA, compare data-selection policies, resume training from saved state, and test whether a generative fallback adds value over strong CPU classifiers.
+**When is a small language model worth the extra compute?** On BANKING77, four passes of LoRA training improved Qwen’s intent classification substantially. A frozen MiniLM encoder still classified more queries correctly, and routing difficult queries to Qwen added only **0.17 percentage points** on average.
 
-**Status:** completed exploratory portfolio study. Main results can be recalculated locally from included predictions. This is not a published paper, a state-of-the-art benchmark claim, or a production banking system.
+[Run the CPU demo](docs/CPU_DEMO.md) · [Inspect the architecture](docs/ARCHITECTURE.md) · [Reproduce the results](docs/REPRODUCTION.md) · [Read the decision log](docs/DECISIONS.md)
+
+## Same examples, different classifiers
+
+Each row uses one block 1 subset of 1,232 training examples and the same 2,246 exploratory queries. Scores are macro accuracy across 77 intents. LoRA and routing results average two optimizer seeds. The last column shows the share of queries sent to LoRA under the routing policy.
+
+| Selection | MiniLM | LoRA, 4 passes | MiniLM with LoRA fallback | LoRA calls |
+|---|---:|---:|---:|---:|
+| Random | 82.85% | 69.22% | 83.07% | 7.21% |
+| Lexical coverage | 84.04% | 70.88% | 84.24% | 7.21% |
+| Semantic coverage | 84.15% | 68.82% | 84.26% | 6.77% |
+
+The router used a threshold chosen on development queries. Its actual call rate on the probe averaged **7.06%**. The study reused this training-derived probe and left the official test split untouched. These results support a decision to stop this experiment. They do not establish a general model ranking or measured cost savings.
+
+## Try a prediction on CPU
+
+In a Python 3.12 or 3.13 environment, run these commands from the repository root.
+
+```bash
+python -m pip install -r configs/requirements-analysis.txt
+python scripts/cpu_demo.py --fetch --verify "How do I activate my card?"
+```
+
+This downloads the public training CSV and fits a separate TF-IDF/SVM baseline locally. Expect `activate_my_card` first and 2,631 predictions matching the archive. See the [demo guide](docs/CPU_DEMO.md) for Windows commands, offline use and two failure cases.
 
 ## What this project demonstrates
 
@@ -28,9 +51,9 @@ These are macro accuracies averaged over two optimizer seeds on the same 2,246-q
 
 ![Development learning curves and fixed probe endpoints](assets/continuation_results.png)
 
-Strong CPU controls changed the interpretation. Frozen MiniLM prototypes reached 81.60–84.01% across selection policies in the three-block study. Those systems differ in architecture and pretraining; this is not a matched-compute architecture comparison. It is a reason to include inexpensive alternatives before spending more GPU.
+Across all three selection blocks, the CPU controls showed a similar pattern. Frozen MiniLM prototypes reached 81.60–84.01% across selection policies in the three-block study. Those systems differ in architecture and pretraining; this is not a matched-compute architecture comparison. It is a reason to include inexpensive alternatives before spending more GPU.
 
-The final MiniLM-confidence gate gained only **+0.17 pp** while calling LoRA on about **7.06%** of queries. An earlier cheap-only switch gained **+0.33 pp** without LLM calls. These exploratory averages do not support another cascade-training sweep. The project ends with an evidence-based stop decision.
+The final MiniLM-confidence gate gained only **+0.17 pp** while calling LoRA on about **7.06%** of queries. An earlier CPU-only switch gained **+0.33 pp** without LLM calls. The two recipes used different feature scaling, so their gains are not a controlled head-to-head comparison. These exploratory averages do not support another cascade-training sweep. The project ends with an evidence-based stop decision.
 
 ## Verify the results — no GPU or downloads
 
@@ -65,12 +88,12 @@ The replay checks **40,428 Lab 07 probe predictions**, **6,930 Lab 08 developmen
 - `src/analysis/`: CPU diagnostic and confidence-analysis implementations.
 - `evidence/`: normalized prediction records, metadata, provenance and archived routing decisions.
 - `results/`: per-run tables and derived analysis summaries.
-- `scripts/`: dependency-free evidence replay, public training-text restoration and release verification.
+- `scripts/`: CPU demo, dependency-free evidence replay, public training-text restoration and release verification.
 - `tests/`: metric, evidence, tamper-rejection and packaging tests.
 - `docs/history/`: clearly marked historical reviews, including rejected research directions.
 
-Model weights, optimizer pickles, private Drive content and large embedding caches are excluded. The [reproduction guide](docs/REPRODUCTION.md) explains what can be rebuilt without the original archives. No live repository, release badge or external publication is implied by this packaged snapshot.
+Model weights, optimizer pickles, private Drive content and large embedding caches are excluded. The [reproduction guide](docs/REPRODUCTION.md) explains what can be rebuilt without the original archives. See the [validation record](docs/RELEASE_VALIDATION.md) for the original commit and CI results.
 
 ## Attribution
 
-BANKING77 is by Casanueva et al. / PolyAI and is licensed CC BY 4.0. Qwen and MiniLM retain their upstream model licenses. Project code is MIT; dataset-derived evidence retains applicable dataset terms. See [third-party notices](THIRD_PARTY_NOTICES.md), [references](docs/REFERENCES.md) and the [AI assistance statement](docs/AI_ASSISTANCE.md).
+BANKING77 is by Casanueva et al. / PolyAI and is licensed CC BY 4.0. Qwen and MiniLM retain their upstream model licenses. Project code is MIT; dataset-derived evidence retains applicable dataset terms. See [third-party notices](THIRD_PARTY_NOTICES.md) and [references](docs/REFERENCES.md).

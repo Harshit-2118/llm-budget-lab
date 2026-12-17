@@ -14,6 +14,8 @@ python -m unittest discover -s tests -v
 
 This demonstrates consistency of the included normalized evidence. It does not prove that a transformer would regenerate every output, that a saved optimizer state is correct, or that every GPU timing can be recreated.
 
+To classify new queries and check one CPU model against all 2,631 saved labels, use the [CPU demo](CPU_DEMO.md). It has separate dependencies and leaves the evidence unchanged.
+
 ## Level 2: rerun CPU analyses from public training text
 
 Install analysis dependencies in a separate environment:

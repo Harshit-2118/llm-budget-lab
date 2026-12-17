@@ -1,5 +1,28 @@
 # Architecture and artifact flow
 
+## How the comparison works
+
+```mermaid
+flowchart TD
+    A["BANKING77 training CSV · 9,999 unique texts"] --> B["Reference pool · 7,368"]
+    A --> C["Development · 385 and exploratory probe · 2,246"]
+    B --> D["Random, lexical or semantic selection · 1,232 rows"]
+    D --> E["TF-IDF + linear SVM"]
+    D --> F["Frozen MiniLM prototypes"]
+    D --> G["Qwen + LoRA · one pass"]
+    G --> H["Block 1 only · resume through pass four"]
+    E --> I["Aligned predictions by query ID"]
+    F --> I
+    G --> I
+    H --> I
+    C --> I
+    I --> J["Fit routing rules on development predictions"]
+    J --> K["Replay decisions on the exploratory probe"]
+    I --> K
+```
+
+The [CPU demo](CPU_DEMO.md) follows only the lexical selection and TF-IDF branch for block 1. The router comparison uses saved outputs. Call fractions describe simulated routing.
+
 ## Training path
 
 The experiment creates training-only candidate representations, subset manifests, tokenized examples and immutable study metadata. A selected subset feeds a pretrained causal LM with LoRA modules. The prompt supplies the label contract; loss is masked to the assistant answer. Microbatches accumulate gradients before AdamW updates. Checkpoints retain adapter, optimizer, scaler and random state.
