@@ -2,7 +2,7 @@
 
 [![Verify archived evidence](https://github.com/Harshit-2118/llm-budget-lab/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Harshit-2118/llm-budget-lab/actions/workflows/verify.yml)
 
-**When is a small language model worth the extra compute?** On BANKING77, four passes of LoRA training improved Qwen’s intent classification substantially. A frozen MiniLM encoder still classified more queries correctly, and routing difficult queries to Qwen added only **0.17 percentage points** on average.
+**Should a banking intent classifier call an LLM for hard queries?** On 2,246 exploratory BANKING77 queries, frozen MiniLM beat fine-tuned Qwen across all three sampling methods in block 1. Routing low-confidence queries to Qwen improved macro accuracy by just **0.17 percentage points** on average, so I stopped the training sweep.
 
 [Run the CPU demo](docs/CPU_DEMO.md) · [Inspect the architecture](docs/ARCHITECTURE.md) · [Reproduce the results](docs/REPRODUCTION.md) · [Read the decision log](docs/DECISIONS.md)
 
@@ -16,7 +16,18 @@ Each row uses one block 1 subset of 1,232 training examples and the same 2,246 e
 | Lexical coverage | 84.04% | 70.88% | 84.24% | 7.21% |
 | Semantic coverage | 84.15% | 68.82% | 84.26% | 6.77% |
 
-The router used a threshold chosen on development queries. Its actual call rate on the probe averaged **7.06%**. The study reused this training-derived probe and left the official test split untouched. These results support a decision to stop this experiment. They do not establish a general model ranking or measured cost savings.
+Each row uses a routing threshold set on a separate development split. On average the router called Qwen for **7.06%** of probe queries. The probe came from the training set and was reused across experiments. The official test split remains untouched.
+
+### Which errors did Qwen fix?
+
+On the lexical subset, the models disagreed in both directions. The [saved predictions](evidence/lab08/predictions/) show how often a four-epoch Qwen model corrected a [MiniLM](evidence/cpu_predictions/b1_lexical.json) mistake, and vice versa.
+
+| Qwen optimizer seed | Only Qwen correct | Only MiniLM correct |
+| --- | ---: | ---: |
+| 17 | 107 | 420 |
+| 42 | 114 | 404 |
+
+Each row covers the same 2,246 queries. A useful router would have to identify the first group before calling Qwen while avoiding the second. These counts describe the probe and do not measure serving cost or latency.
 
 ## Try a prediction on CPU
 
