@@ -1,0 +1,10 @@
+{
+ "development":{
+  "unrelated":{"cooking":["How do I make pasta?","How long do I boil spaghetti?"],"weather":["Will it rain tomorrow?","Do I need an umbrella today?"]},
+  "ambiguous":{"card":["My card has an issue","Something happened to my card"],"payment":["Can you check my payment?","I need help with a payment"]}
+ },
+ "evaluation":{
+  "unrelated":{"library":["Can I renew a library book?","When is my library book due?"],"concert":["Where can I buy concert tickets?","How much is a concert ticket?"],"rail":["Has my train been delayed?","When does my train arrive?"],"game":["How do I change my game avatar?","Can I reset my game character?"],"phone":["How do I activate my SIM?","My new SIM has not arrived"],"travel":["Can I book a hotel?","Is my hotel booking confirmed?"]},
+  "ambiguous":{"transfer":["Something is wrong with my transfer","Can you look at my transfer?"],"cash":["Can you check the cash machine?","I need help with an ATM"],"account":["What changed on my account?","Can you check my account?"],"balance":["My balance looks odd","Please explain my balance"],"exchange":["What happened with my exchange?","I have a currency question"],"refund":["What about my refund?","Please help with a refund"]}
+ }
+}

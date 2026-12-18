@@ -6,6 +6,12 @@
 
 [Run the CPU demo](docs/CPU_DEMO.md) · [Inspect the architecture](docs/ARCHITECTURE.md) · [Reproduce the results](docs/REPRODUCTION.md) · [Read the decision log](docs/DECISIONS.md)
 
+## What does the accuracy gain cost on CPU?
+
+On the lexical subset, MiniLM improved macro accuracy from **81.01% to 84.04%** over TF-IDF. Median single-query latency rose from **0.71 ms to 11.31 ms** on the same CPU. The [benchmark and raw measurements](docs/CPU_DEMO.md#cpu-benchmark) cover three fresh processes per model.
+
+Could TF-IDF decline uncertain requests instead? A [margin experiment](docs/ABSTENTION.md) retained 76.27% of banking queries with 91.01% accuracy among those accepted. It also assigned banking labels to five of twelve unrelated requests. The demo keeps showing all predictions so these failures remain visible.
+
 ## Same examples, different classifiers
 
 Each row uses one block 1 subset of 1,232 training examples and the same 2,246 exploratory queries. Scores are macro accuracy across 77 intents. LoRA and routing results average two optimizer seeds. The last column shows the share of queries sent to LoRA under the routing policy.

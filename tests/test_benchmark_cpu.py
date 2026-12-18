@@ -57,3 +57,30 @@ class OfflineTest(unittest.TestCase):
                 self.assertEqual(run.call_count, 3)
                 self.assertEqual(list(report["runs"]), ["tfidf"])
                 self.assertIn("TF-IDF only", report["scope"])
+
+
+class PublishedResults(unittest.TestCase):
+    def test_runs(self):
+        data = b.read_json(b.ROOT / "results/benchmark.json")
+        for name in ["tfidf", "minilm_prototype"]:
+            runs = data["runs"][name]
+            self.assertEqual(len(runs), 3)
+            self.assertEqual(len({r["prediction_sha"] for r in runs}), 1)
+            for r in runs:
+                self.assertEqual(r["mismatches"], 0)
+                self.assertEqual(r["batch_sizes"], [16] * 140 + [6])
+
+    def test_abstention(self):
+        data = b.read_json(b.ROOT / "results/abstention.json")
+        cases = b.read_json(b.ROOT / "configs/abstention_v1.json")
+
+        def families(split):
+            return {k for g in cases[split].values() for k in g}
+
+        self.assertTrue(families("development").isdisjoint(families("evaluation")))
+        self.assertEqual(len(data["examples"]), 24)
+        for row in data["examples"]:
+            self.assertEqual(row["accepted"], row["margin"] >= data["threshold"])
+        self.assertEqual(
+            sum(r["accepted"] for r in data["examples"] if r["kind"] == "unrelated"), 5
+        )

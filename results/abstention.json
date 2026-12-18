@@ -1,0 +1,201 @@
+{
+  "threshold": 0.24840919053884025,
+  "probe_size": 2246,
+  "accepted": 1713,
+  "correct": 1559,
+  "original_correct": 1819,
+  "examples": [
+    {
+      "kind": "unrelated",
+      "family": "library",
+      "text": "Can I renew a library book?",
+      "prediction": "receiving_money",
+      "margin": 0.07705520453970816,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "library",
+      "text": "When is my library book due?",
+      "prediction": "receiving_money",
+      "margin": 0.001619112605502182,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "concert",
+      "text": "Where can I buy concert tickets?",
+      "prediction": "card_acceptance",
+      "margin": 0.22530736724886125,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "concert",
+      "text": "How much is a concert ticket?",
+      "prediction": "top_up_limits",
+      "margin": 0.14808988476408635,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "rail",
+      "text": "Has my train been delayed?",
+      "prediction": "top_up_reverted",
+      "margin": 0.3862949862634295,
+      "accepted": true
+    },
+    {
+      "kind": "unrelated",
+      "family": "rail",
+      "text": "When does my train arrive?",
+      "prediction": "card_delivery_estimate",
+      "margin": 0.39813800810383015,
+      "accepted": true
+    },
+    {
+      "kind": "unrelated",
+      "family": "game",
+      "text": "How do I change my game avatar?",
+      "prediction": "exchange_via_app",
+      "margin": 0.19671345244783423,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "game",
+      "text": "Can I reset my game character?",
+      "prediction": "passcode_forgotten",
+      "margin": 0.27065380124333516,
+      "accepted": true
+    },
+    {
+      "kind": "unrelated",
+      "family": "phone",
+      "text": "How do I activate my SIM?",
+      "prediction": "activate_my_card",
+      "margin": 1.9265095605418034,
+      "accepted": true
+    },
+    {
+      "kind": "unrelated",
+      "family": "phone",
+      "text": "My new SIM has not arrived",
+      "prediction": "card_arrival",
+      "margin": 0.2611386916645826,
+      "accepted": true
+    },
+    {
+      "kind": "unrelated",
+      "family": "travel",
+      "text": "Can I book a hotel?",
+      "prediction": "lost_or_stolen_phone",
+      "margin": 0.19892085579444563,
+      "accepted": false
+    },
+    {
+      "kind": "unrelated",
+      "family": "travel",
+      "text": "Is my hotel booking confirmed?",
+      "prediction": "receiving_money",
+      "margin": 0.014220430359634717,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "transfer",
+      "text": "Something is wrong with my transfer",
+      "prediction": "card_payment_wrong_exchange_rate",
+      "margin": 0.0327712501218127,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "transfer",
+      "text": "Can you look at my transfer?",
+      "prediction": "failed_transfer",
+      "margin": 0.25581361547188386,
+      "accepted": true
+    },
+    {
+      "kind": "ambiguous",
+      "family": "cash",
+      "text": "Can you check the cash machine?",
+      "prediction": "top_up_by_cash_or_cheque",
+      "margin": 0.0070970783869075404,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "cash",
+      "text": "I need help with an ATM",
+      "prediction": "card_swallowed",
+      "margin": 0.424320045053617,
+      "accepted": true
+    },
+    {
+      "kind": "ambiguous",
+      "family": "account",
+      "text": "What changed on my account?",
+      "prediction": "terminate_account",
+      "margin": 0.041980365766238315,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "account",
+      "text": "Can you check my account?",
+      "prediction": "terminate_account",
+      "margin": 0.03768508490871603,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "balance",
+      "text": "My balance looks odd",
+      "prediction": "balance_not_updated_after_bank_transfer",
+      "margin": 0.576555298347385,
+      "accepted": true
+    },
+    {
+      "kind": "ambiguous",
+      "family": "balance",
+      "text": "Please explain my balance",
+      "prediction": "balance_not_updated_after_bank_transfer",
+      "margin": 0.6790332643160332,
+      "accepted": true
+    },
+    {
+      "kind": "ambiguous",
+      "family": "exchange",
+      "text": "What happened with my exchange?",
+      "prediction": "exchange_charge",
+      "margin": 0.026721656530344307,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "exchange",
+      "text": "I have a currency question",
+      "prediction": "get_physical_card",
+      "margin": 0.06726325929800336,
+      "accepted": false
+    },
+    {
+      "kind": "ambiguous",
+      "family": "refund",
+      "text": "What about my refund?",
+      "prediction": "Refund_not_showing_up",
+      "margin": 1.273136156744862,
+      "accepted": true
+    },
+    {
+      "kind": "ambiguous",
+      "family": "refund",
+      "text": "Please help with a refund",
+      "prediction": "Refund_not_showing_up",
+      "margin": 0.0016455868849625244,
+      "accepted": false
+    }
+  ]
+}
