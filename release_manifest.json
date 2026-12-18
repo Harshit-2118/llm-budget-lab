@@ -20,7 +20,7 @@
     "configs/requirements-gpu-recorded.txt": "46d5e5ebef12a886020f8cbf31eda90b5e0fbcb1819551281132a0482d8deb6d",
     "configs/requirements-plots.txt": "be923c642695914a2c78b1fe8cd465496994e45d41c89ae86b5962883f01eb27",
     "docs/ARCHITECTURE.md": "45241e8ecbaf737efa889cafcb61f3f96e68285bc363756786f3620ed5c6100e",
-    "docs/CPU_DEMO.md": "a0af5e0c52461d755087006c933dd01940d90d528db798753415212c895a8017",
+    "docs/CPU_DEMO.md": "2c834165cd1805f2210f1fd15a1999f5dd91a02a46e4d88128afc3c20c71cea7",
     "docs/CV_AND_INTERVIEW.md": "03f523abc484c830bd6a5785a5a3b70722118258b28a87564ba5dc0ae53eb2e7",
     "docs/DECISIONS.md": "4f0636b4dee2e290da73288dada52d4d0ca270983ee589d8b1dcb71e6101748a",
     "docs/LIMITATIONS.md": "9a8a9011ed278b07915a21f2f3a7cb14368412d59812c7c67e0a1f16cb58adfe",
@@ -138,6 +138,7 @@
     "notebooks/lab06_banking77_adapter_allocation.ipynb": "16eab34349c593d63125add29016ee5b15bc9a7e724e5a0d372a28b5bea9f2a8",
     "notebooks/lab07_banking77_selector_transfer.ipynb": "5199f7c124a9dbf0e37e0dfdac5eb96c966f8538ab1453f7134b12b2e1afe949",
     "notebooks/lab08_banking77_six_continuations.ipynb": "965d3fcbc0f5bce66ba8f1f679394b583843530dffdb20540b57365f4c82d132",
+    "results/benchmark.json": "9079af291ff8afe2dfaf23f371b24a735b449002bf6bcfd60caf9cce2cfb1a7f",
     "results/early_pilot.csv": "118ceb0fdbf86bf48cd930105802df5a0579fbb33b521e08e8e2cf502a747d08",
     "results/lab07/all_runs.csv": "1de8ab61c7e70ba7b9eadf629b231384611333c62ff9f3b5c994b4b43b0a3b2a",
     "results/lab07/confusions.csv": "18df026d7e31d374dbf9c1ccf54848be3998fe7a50d1e8cc0b5272448f0aae0c",
@@ -168,6 +169,7 @@
     "results/routing/minilm_gate_results.csv": "9b899d2a44ef0cbee8db06eadd74eb7aad406f1865b3cee64be6df44ae65440b",
     "results/routing/minilm_paired_feature_effects.csv": "26caca6d63a4ea3bf3e13398437b3c258209af6e109ba5fb2d641e591c38d1e7",
     "results/routing/minilm_tfidf_verification.csv": "a8114baec5b819c63c38a89e0af950a36f2d62a7bbeed0a550fe750e270a052b",
+    "scripts/benchmark_cpu.py": "2705e1816edec87d310c2b272e8d89c8eeddf44322b4fbcc0fe4ed1a9e30ca22",
     "scripts/cpu_demo.py": "93e434e4332902ef1108b8022531bde9a49c42dd7a2d262c83efd571dbf8a013",
     "scripts/evidence_io.py": "f4b7d05b4fb532ead1b06cd5082ec33ad51084afcd47257b461c2030ab1d1795",
     "scripts/plot_results.py": "7cac964cc17600a95e88efc92639c1cd5a4b300d753f67c5006f82f64e1f09b3",
@@ -186,6 +188,7 @@
     "src/training/lab07_parent.py": "d0cb186389c5359703df60bc7ab447c7aeac309f58fa0d59cb298df2c9b09961",
     "src/training/transfer_lab.py": "d0cb186389c5359703df60bc7ab447c7aeac309f58fa0d59cb298df2c9b09961",
     "tests/smoke_cpu.py": "0def985d36bbbd65b5e1cdfd37434966e1ff492af5123b33f0340facccc68c78",
+    "tests/test_benchmark_cpu.py": "90f1d9e3232060148ab3fb47b7e35a00dd2f4fb09be774c55a7b480af86c184a",
     "tests/test_cpu_demo.py": "2f6effc1670a9cf8274de39a6b54412cd5b527d85eebac72c252fe866ec8e729",
     "tests/test_portfolio.py": "eaf30de598c9cc861230286b9e939a00bd53f8e83473158891f3d156afa000e9"
   }
